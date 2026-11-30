@@ -7,8 +7,8 @@
 <meta name="description" content="QuestionPaper: AI question papers, MCQs, worksheets and answer keys for CBSE and Tamil Nadu teachers.">
 <link rel="icon" href="logo_icon.png">
 <style>
-:root{--bg:#ffffff;--fg:#1f2937;--muted:#6b7280;--line:#e5e7eb;--accent:#1d4ed8;--card:#f8fafc}
-@media (prefers-color-scheme:dark){:root{--bg:#0f172a;--fg:#e5e7eb;--muted:#9ca3af;--line:#334155;--accent:#93c5fd;--card:#1e293b}}
+:root{--bg:#ffffff;--fg:#1f2937;--muted:#6b7280;--line:#e5e7eb;--accent:#1d4ed8;--card:#f8fafc;--p1:#1d4ed8;--p2:#15803d;--p3:#c2410c;--p4:#7c3aed}
+@media (prefers-color-scheme:dark){:root{--bg:#0f172a;--fg:#e5e7eb;--muted:#9ca3af;--line:#334155;--accent:#93c5fd;--card:#1e293b;--p1:#93c5fd;--p2:#86efac;--p3:#fdba74;--p4:#c4b5fd}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .wrap{max-width:860px;margin:0 auto;padding:0 16px}
@@ -28,7 +28,8 @@ a{color:var(--accent)}
 .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:20px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
-.card h3{margin:0 0 4px}
+.card h3{margin:0 0 4px;font-weight:800}
+.plan-single{color:var(--p1)}.plan-pack{color:var(--p2)}.plan-monthly{color:var(--p3)}.plan-yearly{color:var(--p4)}
 .price{font-size:28px;font-weight:700;margin:4px 0}
 footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;color:var(--muted)}
 footer a{color:var(--muted);margin-right:14px;white-space:nowrap}
@@ -44,7 +45,7 @@ footer a{color:var(--muted);margin-right:14px;white-space:nowrap}
 <h1>Pricing</h1>
 <p>All prices are in Indian Rupees (&#8377;). Every plan is a <strong>one-time
 payment</strong> and <strong>nothing renews automatically</strong>.</p>
-<div class="cards"><div class="card"><h3>Single set</h3><div class="price">&#8377;49</div><p>2 credits: any 2 AI generations (e.g. a paper + its answer key, or 2 papers). Never expire.</p></div><div class="card"><h3>Exam Pack</h3><div class="price">&#8377;189</div><p>10 credits: any 10 AI generations. Never expire.</p></div><div class="card"><h3>Monthly</h3><div class="price">&#8377;399</div><p>30 days, up to 25 generations.</p></div><div class="card"><h3>Yearly</h3><div class="price">&#8377;3,999</div><p>365 days, up to 25 generations every 30 days. 2 months free.</p></div></div>
+<div class="cards"><div class="card"><h3 class="plan-single">Single set</h3><div class="price">&#8377;49</div><p><strong>2 credits</strong>: any 2 AI generations (e.g. a paper + its answer key, or 2 papers). Never expire.</p></div><div class="card"><h3 class="plan-pack">Exam Pack</h3><div class="price">&#8377;189</div><p><strong>10 credits</strong>: any 10 AI generations. Never expire.</p></div><div class="card"><h3 class="plan-monthly">Monthly</h3><div class="price">&#8377;399</div><p>30 days, <strong>up to 25 generations</strong>.</p></div><div class="card"><h3 class="plan-yearly">Yearly</h3><div class="price">&#8377;3,999</div><p>365 days, <strong>up to 25 generations</strong> every 30 days. 2 months free.</p></div></div>
 <p><strong>Big Hard papers:</strong> a Hard question paper for Class 10 to 12 with 60 marks
 or more uses 2 generations (or 2 credits), as it takes much more AI work. Everything else uses 1.</p>
 <p><strong>Free trial:</strong> 4 AI credits for every new account, with no time limit.
