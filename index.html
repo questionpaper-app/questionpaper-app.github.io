@@ -4,66 +4,169 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Home | QuestionPaper</title>
-<meta name="description" content="QuestionPaper: AI question papers, MCQs, worksheets and answer keys for CBSE and Tamil Nadu teachers.">
+<meta name="description" content="QuestionPaper: AI question papers, MCQs, worksheets and answer keys for CBSE teachers, Grades 1 to 12. Free practice papers from 10,000+ real CBSE board questions.">
 <link rel="icon" href="logo_icon.png">
 <style>
-:root{--bg:#ffffff;--fg:#1f2937;--muted:#6b7280;--line:#e5e7eb;--accent:#1d4ed8;--card:#f8fafc}
-@media (prefers-color-scheme:dark){:root{--bg:#0f172a;--fg:#e5e7eb;--muted:#9ca3af;--line:#334155;--accent:#93c5fd;--card:#1e293b}}
+:root{--bg:#ffffff;--fg:#111a3a;--text:#374151;--muted:#6b7280;--line:#e5e7eb;--accent:#1d4ed8;--accent2:#7c5cf0;--soft:#f4f5fd;--card:#ffffff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:860px;margin:0 auto;padding:0 16px}
-header{border-bottom:1px solid var(--line)}
+img{max-width:100%}
+.stats>*,.cards>*,.steps>*{min-width:0}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:#fff}
 header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--fg);text-decoration:none}
-.brand img{width:36px;height:36px}
-nav{display:flex;flex-wrap:wrap;gap:4px 16px}
-nav a{color:var(--fg);text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;color:var(--fg);text-decoration:none}
+.brand img{width:42px;height:42px}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px}
+nav a{color:var(--fg);text-decoration:none;font-size:18px}
 nav a:hover{color:var(--accent)}
-main{padding:32px 0 48px}
-h1{font-size:30px;line-height:1.25;margin:0 0 12px}
-h2{font-size:22px;margin:32px 0 8px}
-h4{font-size:18px;margin:28px 0 6px}
 a{color:var(--accent)}
-.muted{color:var(--muted)}
-.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:20px 0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
-.card h3{margin:0 0 4px}
-.price{font-size:28px;font-weight:700;margin:4px 0}
-footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;color:var(--muted)}
-footer a{color:var(--muted);margin-right:14px;white-space:nowrap}
+h1,h2,h3{color:var(--fg)}
+/* hero */
+.hero{background:var(--soft);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding-top:40px;padding-bottom:56px}
+.hero h1{font-size:44px;line-height:1.15;margin:0 0 18px;letter-spacing:-.5px}
+.hl{background:linear-gradient(transparent 82%,#b9a6ff 82%,#b9a6ff 94%,transparent 94%)}
+.hero p{margin:0 0 14px}
+.hero-img{border-radius:120px 18px 18px 18px;width:100%;height:100%;max-height:460px;object-fit:cover;box-shadow:0 10px 30px rgba(17,26,58,.12)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;padding:14px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:19px;margin:10px 0 8px}
+.btn:hover{background:#1e40af}
+.note{font-size:15px;color:var(--muted);margin:0}
+/* highlight strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:-32px auto 0;position:relative}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(17,26,58,.07)}
+.stat b{display:block;font-size:26px;color:var(--accent);line-height:1.2}
+.stat span{font-size:15px}
+.free{display:inline-block;background:#16a34a;color:#fff;font-size:12px;font-weight:800;padding:2px 8px;border-radius:20px;vertical-align:middle;margin-left:4px;letter-spacing:.5px}
+section{padding:48px 0 8px}
+h2{font-size:34px;margin:0 0 6px;display:inline-block}
+h2::after{content:"";display:block;width:90px;height:5px;border-radius:3px;background:var(--accent2);margin-top:8px}
+.sub{color:var(--muted);margin:6px 0 24px}
+/* product cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(17,26,58,.06)}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.card div{padding:16px 20px 20px}
+.card h3{margin:0 0 6px;font-size:22px}
+.card p{margin:0;font-size:16px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{background:var(--soft);border-radius:12px;padding:20px}
+.step::before{counter-increment:s;content:counter(s);display:inline-flex;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:8px}
+.step h3{margin:0 0 4px;font-size:19px}
+.step p{margin:0;font-size:16px}
+/* why list */
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 32px;padding:0;margin:0;list-style:none}
+.why li{padding-left:32px;position:relative}
+.why li::before{content:"\2713";position:absolute;left:0;top:0;color:#16a34a;font-weight:900;font-size:20px}
+.cta{background:linear-gradient(135deg,#1d4ed8,#7c5cf0);color:#fff;border-radius:18px;padding:32px;margin:48px 0 16px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{color:#fff;margin:0}
+.cta h2::after{display:none}
+.cta p{margin:4px 0 0;opacity:.9}
+.cta .btn{background:#fff;color:var(--accent)}
+@media (max-width:900px){
+ .hero .wrap{grid-template-columns:1fr}
+ .hero h1{font-size:34px}
+ .hero-img{max-height:320px;border-radius:18px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps{grid-template-columns:1fr}
+ .why{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+ body{font-size:16px}
+ .hero h1{font-size:29px}
+ h2{font-size:27px}
+ nav{gap:4px 18px}
+ nav a{font-size:16px}
+ .cards{grid-template-columns:1fr}
+ .stat b{font-size:22px}
+ .btn{width:100%;justify-content:center}
+}
 </style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <header><div class="wrap">
 <a class="brand" href="index.html"><img src="logo_icon.png" alt="">QuestionPaper</a>
 <nav><a href="index.html">Home</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
 </div></header>
-<main><div class="wrap">
 
-<h1>Question papers in minutes, for Indian school teachers</h1>
+<div class="hero"><div class="wrap">
+<div>
+<h1>Question papers in <span class="hl">minutes</span>, for CBSE teachers</h1>
 <p>QuestionPaper uses AI to help teachers, tutors and parents make
 <strong>question papers, MCQ papers, worksheets, topic explanations and answer keys</strong>
-for CBSE and Tamil Nadu board classes, Grades 1 to 12. Papers follow the board
-pattern, with sections, marks and the syllabus you choose, and download as Word or PDF.</p>
-<p>For Grades 10 and 12 it can also build practice papers from questions in
-past CBSE board papers that CBSE has made public.</p>
-<p><a class="btn" href="https://papermate.streamlit.app">Open the QuestionPaper app</a></p>
-<p class="muted">New accounts get a free trial of 4 AI credits, with no time limit. No card needed.</p>
-<h2>What you can make</h2>
-<div class="cards">
-<div class="card"><h3>Question papers</h3><p>Unit tests, term exams and board-style papers with sections and marks.</p></div>
-<div class="card"><h3>MCQ papers &amp; worksheets</h3><p>Practice sets for any chapter or topic.</p></div>
-<div class="card"><h3>Answer keys</h3><p>For your own papers, or from a photo or PDF of a paper.</p></div>
-<div class="card"><h3>Topic explanations</h3><p>Clear notes on a topic for class or revision.</p></div>
+for CBSE Grades 1 to 12. Papers follow the CBSE pattern, with sections,
+marks and the chapters you choose, and download as Word or PDF.</p>
+<p>For Grades 10 and 12 you can also make <strong>free practice papers from real
+past CBSE board questions</strong>.</p>
+<a class="btn" href="https://questionpaper.app/?from=website">Start free &rarr;</a>
+<p class="note">4 free AI credits for every new account. No card needed.</p>
 </div>
-<p>See <a href="pricing.html">pricing</a> for paid plans.</p>
+<img class="hero-img" src="img/hero.jpg" alt="A teacher making a question paper on her laptop">
+</div></div>
 
-</div></main>
-<footer><div class="wrap">
-<p><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="refunds.html">Cancellation & Refund Policy</a><a href="shipping.html">Shipping & Delivery Policy</a><a href="contact.html">Contact</a></p>
-<p>&copy; 2026 QuestionPaper &middot; Chennai, India &middot; questionpapercbse.app@gmail.com</p>
-<p>QuestionPaper is not affiliated with or endorsed by CBSE or any other board.</p>
+<div class="wrap">
+<div class="stats">
+<div class="stat"><b>10,000+</b><span>questions from real CBSE board papers <span class="free">FREE</span></span></div>
+<div class="stat"><b>Grades 1&ndash;12</b><span>CBSE subjects and NCERT chapters</span></div>
+<div class="stat"><b>New every time</b><span>AI writes fresh questions for each paper</span></div>
+<div class="stat"><b>Word + PDF</b><span>ready to print, with your school's name and logo</span></div>
+</div>
+
+<section>
+<h2>What you can make</h2>
+<p class="sub">Everything a teacher needs for tests and revision, in one place.</p>
+<div class="cards">
+<div class="card"><img src="img/card_paper.jpg" alt=""><div><h3>Question papers</h3><p>Unit tests, term exams and board-style papers with sections, marks and internal choice.</p></div></div>
+<div class="card"><img src="img/card_mcq.jpg" alt=""><div><h3>MCQ papers &amp; worksheets</h3><p>Practice sets for any chapter or topic, easy to hard.</p></div></div>
+<div class="card"><img src="img/card_key.jpg" alt=""><div><h3>Answer keys</h3><p>For your own papers, or from a photo or PDF of any paper.</p></div></div>
+<div class="card"><img src="img/card_explain.jpg" alt=""><div><h3>Topic explanations</h3><p>Clear notes on a topic for class or revision.</p></div></div>
+</div>
+</section>
+
+<section id="how">
+<h2>How it works</h2>
+<p class="sub">From a blank page to a printed paper in three steps.</p>
+<div class="steps">
+<div class="step"><h3>Choose grade &amp; subject</h3><p>Pick the full syllabus or just the NCERT chapters you have taught.</p></div>
+<div class="step"><h3>Choose the paper</h3><p>Unit test, term exam or board exam pattern; marks and difficulty.</p></div>
+<div class="step"><h3>Download &amp; print</h3><p>Get the paper and its answer key as Word or PDF. Edit in Word if you like.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Why teachers use QuestionPaper</h2>
+<p class="sub">Made for Indian classrooms and the CBSE way of setting papers.</p>
+<ul class="why">
+<li><strong>Follows the CBSE pattern</strong> &ndash; sections, marks, case-based and assertion-reason questions, as in board papers.</li>
+<li><strong>Real board questions, free</strong> &ndash; Class 10 and 12 practice papers shuffled from past CBSE board papers (14 subjects).</li>
+<li><strong>Diagrams and graphs</strong> &ndash; science and maths papers can include figures, tables and graphs.</li>
+<li><strong>Your school's header</strong> &ndash; school name, logo, exam name and date on every paper.</li>
+<li><strong>Answer key from a photo</strong> &ndash; snap a paper with your phone and get the answers.</li>
+<li><strong>Works on phone or computer</strong> &ndash; nothing to install, just open questionpaper.app.</li>
+</ul>
+</section>
+
+<div class="cta">
+<div><h2>Make your first paper today</h2><p>4 free AI credits &middot; free board-paper practice &middot; no card needed</p></div>
+<a class="btn" href="https://questionpaper.app/?from=website">Open the QuestionPaper app &rarr;</a>
+</div>
+<p class="note" style="margin-bottom:32px">AI can make mistakes: please read every paper before giving it to students. See <a href="pricing.html">pricing</a> for paid plans.</p>
+</div>
+
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a class="fb" href="index.html"><img src="logo_icon.png" alt="">QuestionPaper</a>
+<p>Question papers, worksheets and answer keys for CBSE teachers, Grades 1 to 12.</p>
+<a class="foot-btn" href="https://www.questionpaper.app/?from=website">Open the app &rarr;</a></div>
+<div><h4>QuestionPaper</h4><ul><li><a href="index.html">Home</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Policies</h4><ul><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="refunds.html">Cancellation &amp; Refund Policy</a></li><li><a href="shipping.html">Shipping &amp; Delivery Policy</a></li></ul></div>
+<div><h4>Get in touch</h4><ul><li><a class="mail" href="mailto:questionpapercbse.app@gmail.com">questionpapercbse.app@<wbr>gmail.com</a></li><li>Chennai, India</li></ul></div>
+</div>
+<div class="foot-bottom"><span>&copy; 2026 QuestionPaper</span><span>Not affiliated with or endorsed by CBSE or any other board.</span></div>
 </div></footer>
+<script src="fx.js"></script>
 </body>
 </html>
