@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CBSE Class 12 Biology Question Paper Generator (2026-27) | QuestionPaper</title>
+<meta name="description" content="Make a CBSE Class 12 Biology question paper in about a minute: 2026-27 syllabus and board pattern, chapter-wise, with answer key, school logo, Word and PDF. Free board practice papers.">
+<link rel="canonical" href="https://questionpaper-app.github.io/cbse-class-12-biology-question-paper/">
+<meta property="og:title" content="CBSE Class 12 Biology Question Paper Generator (2026-27) | QuestionPaper">
+<meta property="og:description" content="Make a CBSE Class 12 Biology question paper in about a minute: 2026-27 syllabus and board pattern, chapter-wise, with answer key, school logo, Word and PDF. Free board practice papers.">
+<meta property="og:url" content="https://questionpaper-app.github.io/cbse-class-12-biology-question-paper/">
+<meta property="og:image" content="https://questionpaper-app.github.io/logo.png">
+<link rel="icon" href="../logo_icon.png">
+<style>
+:root{--bg:#ffffff;--fg:#1f2937;--muted:#6b7280;--line:#e5e7eb;--accent:#1d4ed8;--card:#f8fafc;--paper:#ffffff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f172a;--fg:#e5e7eb;--muted:#9ca3af;--line:#334155;--accent:#93c5fd;--card:#1e293b;--paper:#ffffff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--fg);text-decoration:none}
+.brand img{width:36px;height:36px}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+nav a{color:var(--fg);text-decoration:none}
+nav a:hover{color:var(--accent)}
+main{padding:28px 0 48px}
+h1{font-size:30px;line-height:1.25;margin:0 0 12px}
+h2{font-size:22px;margin:36px 0 10px}
+a{color:var(--accent)}
+.muted{color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.crumbs{font-size:14px;color:var(--muted);margin-bottom:10px}
+.crumbs a{color:var(--muted)}
+.paper{background:var(--paper);color:#111827;border:1px solid #d1d5db;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.12);
+  padding:28px 30px;margin:20px 0;font-family:"Times New Roman",Georgia,serif;font-size:15px;line-height:1.5;max-width:640px}
+.paper .school{text-align:center;font-weight:700;font-size:19px;letter-spacing:.5px}
+.paper .exam{text-align:center;font-weight:700;margin:2px 0 10px}
+.paper .meta{display:flex;justify-content:space-between;border-top:1.5px solid #111;border-bottom:1.5px solid #111;padding:4px 0;font-weight:700}
+.paper .sec{text-align:center;font-weight:700;margin:14px 0 2px}
+.paper .secnote{text-align:center;font-style:italic;font-size:14px;margin-bottom:8px}
+.paper .q{margin:8px 0 2px}
+.bfig{display:block;max-width:100%;height:auto;margin:4px 0 8px;background:#fff;border-radius:4px}
+.paper .mk{float:right;font-weight:700}
+.paper .opts{list-style:none;padding-left:22px;margin:0 0 6px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.paper .fade{text-align:center;color:#6b7280;font-style:italic;margin-top:12px;font-family:system-ui,sans-serif;font-size:13px}
+.caption{font-size:14px;color:var(--muted);margin-top:-8px}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--card)}
+td.n{text-align:center;white-space:nowrap}
+.sample{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}
+.sample .q{margin:0}
+.sample .mk{color:var(--muted);font-weight:600}
+.sample .opts{margin:6px 0 0}
+.sample .src{font-size:13px;color:var(--muted);margin-top:6px}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0;padding:0;list-style:none}
+.feats li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{font-weight:600;cursor:pointer}
+.mail{overflow-wrap:anywhere}
+/* Lively bits (17 Dec): rotating word, hooks, stats, compare; scroll effect + footer in site.css / fx.js */
+.rot{display:inline-block;color:var(--accent);transition:opacity .45s,transform .45s}
+.rot.out{opacity:0;transform:translateY(-8px)}
+.hooks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0}
+.hook{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.hook .ask{font-weight:700;font-size:17px;margin:0 0 4px}
+.hook .ans{margin:0;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.stat{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;background:linear-gradient(180deg,var(--card),transparent)}
+.stat b{display:block;font-size:30px;line-height:1.2;color:var(--accent)}
+.stat span{font-size:14px;color:var(--muted)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:12px 0}
+.vs div{padding:10px 14px;border-top:1px solid var(--line)}
+.vs .h{font-weight:700;border-top:0;background:var(--card)}
+.vs .us{background:rgba(29,78,216,.06)}
+.free{display:inline-block;font-weight:800;letter-spacing:.5px;color:#fff;padding:0 .45em;border-radius:6px;
+  background:linear-gradient(110deg,#16a34a 0%,#22c55e 40%,#bbf7d0 50%,#22c55e 60%,#16a34a 100%);background-size:250% 100%;
+  animation:shine 3s linear infinite;box-shadow:0 2px 8px rgba(22,163,74,.35);line-height:1.5}
+.paper .free{color:inherit;background:none;box-shadow:none;animation:none;padding:0;font-weight:inherit;letter-spacing:0}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce){.free{animation:none}.rot,.hook{transition:none}}
+@media (max-width:560px){th,td{padding:6px 6px;font-size:14px}.paper{padding:18px 14px}.paper .opts{grid-template-columns:1fr}h1{font-size:25px}}
+</style>
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Class 12 Biology paper free?", "acceptedAnswer": {"@type": "Answer", "text": "Practice papers built from past CBSE board questions are free for Class 10 and 12 and don't use any credits. New, AI-written papers use credits: every new account gets 4 free AI credits (no card needed), then plans start at ₹49."}}, {"@type": "Question", "name": "Does it follow the CBSE 2026-27 syllabus?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Papers follow the CBSE 2026-27 syllabus and pattern, and topics that CBSE has removed or does not examine are left out."}}, {"@type": "Question", "name": "Do I get an answer key?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can make an answer key for any paper, and also from a photo or PDF of a paper you already have."}}, {"@type": "Question", "name": "Can I add my school's name and logo?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add your school's name and logo once; they appear at the top of every paper. Papers download as Word (to edit) or PDF (to print)."}}, {"@type": "Question", "name": "Can I choose only some chapters?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pick the full syllabus or just the chapters you have taught, and the marks and difficulty you want."}}]}</script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="../index.html"><img src="../logo_icon.png" alt="">QuestionPaper</a>
+<nav><a href="../index.html">Home</a><a href="../free-cbse-board-papers/">Board papers</a><a href="../pricing.html">Pricing</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="../index.html">Home</a> › <a href="../free-cbse-board-papers/">CBSE</a> › Class 12 › Biology</div>
+<h1>CBSE Class 12 Biology Question Paper Generator</h1>
+<p style="font-size:20px;margin:0 0 10px">Make a Class 12 Biology
+<span class="rot" data-words="pre-board paper|MCQ test|unit test|worksheet|answer key">pre-board paper</span>
+in about a minute.</p>
+<p>A <strong>Class 12 Biology</strong> paper with
+the CBSE 2026-27 syllabus and board pattern, the chapters you choose, an answer
+key, and your school's name and logo. Download it as Word or PDF.</p>
+<div class="actions">
+<a class="btn" href="https://www.questionpaper.app/?from=website">Make a Class 12 Biology paper</a>
+<a class="btn ghost" href="https://www.questionpaper.app/?from=website"><span class="free">FREE</span> board practice paper</a>
+</div>
+<p class="muted">New accounts get 4 <span class="free">FREE</span> AI credits, no card needed. Board practice papers for Class 10 and 12 are <span class="free">FREE</span>.</p>
+
+<div class="stats reveal">
+<div class="stat"><b data-count="964">964</b><span>real CBSE board questions (2023-2026), <span class="free">FREE</span> to practise</span></div>
+<div class="stat"><b data-count="13">13</b><span>chapters: pick any or all</span></div>
+<div class="stat"><b>~1 min</b><span>to a ready paper</span></div>
+<div class="stat"><b>0</b><span>repeats: fresh questions every time</span></div>
+</div>
+
+<h2 class="reveal">Sound familiar?</h2>
+<div class="hooks">
+<div class="hook reveal"><p class="ask">🎯 Only want MCQs?</p><p class="ans">Make an MCQ paper or worksheet for one chapter or many. Quick practice, quick marks.</p></div>
+<div class="hook reveal"><p class="ask">📚 Taught just 3 chapters?</p><p class="ans">Tick only those. The paper never strays outside them.</p></div>
+<div class="hook reveal"><p class="ask">⏰ Pre-boards next week?</p><p class="ans">A full board-pattern practice paper from real CBSE questions, <span class="free">FREE</span>, in seconds.</p></div>
+<div class="hook reveal"><p class="ask">📸 Old paper, no answer key?</p><p class="ans">Upload a photo or PDF of it and get the answer key.</p></div>
+<div class="hook reveal"><p class="ask">🏫 Retyping the school header again?</p><p class="ans">Add your school name and logo once. It's on every paper after that.</p></div>
+<div class="hook reveal"><p class="ask">🔥 Need a tougher paper for toppers?</p><p class="ans">Choose the difficulty, and the marks you want, from 20 to 70.</p></div>
+</div>
+
+<h2 class="reveal">What your paper looks like</h2>
+<div class="paper reveal" role="img" aria-label="First page of a Class 12 Biology paper">
+<div class="school">YOUR SCHOOL NAME</div>
+<div class="exam">PRE-BOARD EXAMINATION 2026-27</div>
+<div class="meta"><span>Class 12 · Biology</span><span>Time: 3 hours</span><span>Max. Marks: 70</span></div>
+<div class="sec">SECTION – A</div>
+<div class="secnote">Questions 1 to 16 carry 1 mark each.</div>
+<p class="q"><b>1.</b> Which of the following is not a component of immune system ? <span class="mk">[1]</span></p><ol class="opts"><li>(A) Lymphocytes</li><li>(B) Plasma Proteins</li><li>(C) Red Blood Cells</li><li>(D) Bone Marrow</li></ol><p class="q"><b>2.</b> Select the mismatched pair : <span class="mk">[1]</span></p><ol class="opts"><li>(A) Mega diversity countries in the world – 12</li><li>(B) Genetically different strains of rice in India – Less than 1000</li><li>(C) Robert Mays estimation on global species diversity – 7 million species worldwide</li><li>(D) Zoological parks – Ex-situ conservation</li></ol><p class="q"><b>3.</b> Pomato was produced by fusing protoplasts of <span class="mk">[1]</span></p><ol class="opts"><li>(A) Tomato and Potato</li><li>(B) Pomegranate and Tomato</li><li>(C) Pomegranate and Potato</li><li>(D) Pomegranate, Potato and Tomato</li></ol><p class="q"><b>4.</b> Which of the following sacred groves is found in Meghalaya ? <span class="mk">[1]</span></p><ol class="opts"><li>(A) Jaintia hills</li><li>(B) Bastar</li><li>(C) Chanda</li><li>(D) Sarguja</li></ol>
+<div class="fade">… 33 questions in all, Sections A to E</div>
+</div>
+<p class="caption">A <span class="free">FREE</span> board practice paper: these questions are from the CBSE board exam 2026.
+AI-written papers use the same layout, with new questions every time.</p>
+
+<h2>CBSE Class 12 Biology paper pattern (2026-27)</h2>
+<p>70 marks, 3 hours, 33 questions in 5 sections.
+QuestionPaper builds this pattern for you; you can also make shorter tests of 20, 25, 30, 40 or 50 marks.</p>
+<table><tr><th>Section</th><th>Type of question</th><th>Number</th><th>Marks</th><th>Total</th></tr>
+<tr><td class='n'>A</td><td>Multiple choice and assertion-reason</td><td class='n'>16</td><td class='n'>1</td><td class='n'>16</td></tr><tr><td class='n'>B</td><td>Very short answer</td><td class='n'>5</td><td class='n'>2</td><td class='n'>10</td></tr><tr><td class='n'>C</td><td>Short answer</td><td class='n'>7</td><td class='n'>3</td><td class='n'>21</td></tr><tr><td class='n'>D</td><td>Case study</td><td class='n'>2</td><td class='n'>4</td><td class='n'>8</td></tr><tr><td class='n'>E</td><td>Long answer</td><td class='n'>3</td><td class='n'>5</td><td class='n'>15</td></tr>
+<tr><th colspan="4">Total</th><th class="n">70</th></tr></table>
+
+<h2 class="reveal">Chapters and unit marks</h2>
+<p>Choose the full syllabus or only the chapters you have taught.</p>
+<table><tr><th>Unit</th><th>Chapters</th><th>Marks</th></tr>
+<tr><td>Reproduction</td><td>Sexual Reproduction in Flowering Plants<br>Human Reproduction<br>Reproductive Health</td><td class='n'>16</td></tr><tr><td>Genetics and Evolution</td><td>Principles of Inheritance and Variation<br>Molecular Basis of Inheritance<br>Evolution</td><td class='n'>20</td></tr><tr><td>Biology and Human Welfare</td><td>Human Health and Disease<br>Microbes in Human Welfare</td><td class='n'>12</td></tr><tr><td>Biotechnology and its Applications</td><td>Biotechnology: Principles and Processes<br>Biotechnology and its Applications</td><td class='n'>12</td></tr><tr><td>Ecology and Environment</td><td>Organisms and Populations<br>Ecosystem<br>Biodiversity and its Conservation</td><td class='n'>10</td></tr></table>
+
+<h2 class="reveal">Sample questions from past CBSE board papers</h2>
+<div class="sample reveal"><p class="q">(a) Define Humoral immune response.<br>(b) Name any two types of antibodies found to give humoral immune response in humans. <span class="mk">[2]</span></p><div class="src">CBSE board exam 2026, set 57/1/1</div></div><div class="sample reveal"><p class="q">Give the schematic representation of oogenesis in human female. Indicate chromosome number also. <span class="mk">[3]</span></p><div class="src">CBSE board exam 2026, set 57/1/2</div></div><div class="sample reveal"><img class="bfig" src="c12_biology_2026_57-5-1_q29_1.png" alt="Board question 29, CBSE board exam 2026, set 57/5/1" loading="lazy"><img class="bfig" src="c12_biology_2026_57-5-1_q29_2.png" alt="Board question 29, CBSE board exam 2026, set 57/5/1" loading="lazy"><div class="src">CBSE board exam 2026, set 57/5/1</div></div><div class="sample reveal"><p class="q">(a) Define transgenic animals. Explain in detail any four areas where they can be used for human benefit.<br>OR<br>(b) Describe the structure and working of a sparged stirred-tank bioreactor. <span class="mk">[5]</span></p><div class="src">CBSE board exam 2025, set 57/5/1</div></div>
+<p><a href="https://www.questionpaper.app/?from=website">Make a full practice paper from questions like these</a> (<span class="free">FREE</span> for Class 12).</p>
+
+<h2 class="reveal">Why teachers use QuestionPaper</h2>
+<ul class="feats reveal">
+<li><strong>New questions every time</strong><br>Never the same paper twice.</li>
+<li><strong>Board pattern</strong><br>Sections, marks and question types as in the CBSE exam.</li>
+<li><strong>Answer key</strong><br>For your paper, or from a photo of any paper.</li>
+<li><strong>Your school header</strong><br>Name and logo on every page, Word and PDF.</li>
+</ul>
+
+<h2 class="reveal">A question bank vs QuestionPaper</h2>
+<div class="vs reveal">
+<div class="h">Typical question bank</div><div class="h us">QuestionPaper</div>
+<div>The same questions every year, which students may have seen</div><div class="us">Fresh questions every time you make a paper</div>
+<div>You pick and arrange questions one by one</div><div class="us">The full board pattern, built for you in about a minute</div>
+<div>Plain paper, header typed by hand</div><div class="us">Your school name and logo on every paper</div>
+<div>Often no answer key</div><div class="us">An answer key for every paper</div>
+</div>
+
+<h2>Questions teachers ask</h2>
+<details><summary>Is the Class 12 Biology paper <span class="free">FREE</span>?</summary><p>Practice papers built from past CBSE board questions are <span class="free">FREE</span> for Class 10 and 12 and don&#x27;t use any credits. New, AI-written papers use credits: every new account gets 4 <span class="free">FREE</span> AI credits (no card needed), then plans start at ₹49.</p></details><details><summary>Does it follow the CBSE 2026-27 syllabus?</summary><p>Yes. Papers follow the CBSE 2026-27 syllabus and pattern, and topics that CBSE has removed or does not examine are left out.</p></details><details><summary>Do I get an answer key?</summary><p>Yes. You can make an answer key for any paper, and also from a photo or PDF of a paper you already have.</p></details><details><summary>Can I add my school&#x27;s name and logo?</summary><p>Yes. Add your school&#x27;s name and logo once; they appear at the top of every paper. Papers download as Word (to edit) or PDF (to print).</p></details><details><summary>Can I choose only some chapters?</summary><p>Yes. Pick the full syllabus or just the chapters you have taught, and the marks and difficulty you want.</p></details>
+
+<div class="actions"><a class="btn" href="https://www.questionpaper.app/?from=website">Open QuestionPaper</a></div>
+
+</div></main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a class="fb" href="../index.html"><img src="../logo_icon.png" alt="">QuestionPaper</a>
+<p>Question papers, worksheets and answer keys for CBSE teachers, Grades 1 to 12.</p>
+<a class="foot-btn" href="https://www.questionpaper.app/?from=website">Open the app &rarr;</a></div>
+<div><h4>QuestionPaper</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../pricing.html">Pricing</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+<div><h4>Policies</h4><ul><li><a href="../terms.html">Terms of Service</a></li><li><a href="../privacy.html">Privacy Policy</a></li><li><a href="../refunds.html">Cancellation &amp; Refund Policy</a></li><li><a href="../shipping.html">Shipping &amp; Delivery Policy</a></li></ul></div>
+<div><h4>Get in touch</h4><ul><li><a class="mail" href="mailto:questionpapercbse.app@gmail.com">questionpapercbse.app@<wbr>gmail.com</a></li><li>Chennai, India</li></ul></div>
+</div>
+<div class="foot-bottom"><span>&copy; 2026 QuestionPaper</span><span>Not affiliated with or endorsed by CBSE or any other board.</span><span>Past board questions are shown for practice.</span></div>
+</div></footer>
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io = 'IntersectionObserver' in window;  // scroll fade itself is in fx.js
+  // Numbers count up once they are seen
+  document.querySelectorAll('[data-count]').forEach(function (el) {
+    var end = +el.dataset.count; if (calm || !io) return;
+    var o = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return; o.disconnect();
+      var t0 = performance.now();
+      (function step(t) { var k = Math.min(1, (t - t0) / 1200);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))).toLocaleString('en-IN');
+        if (k < 1) requestAnimationFrame(step); })(t0);
+    }); o.observe(el);
+  });
+  // The headline word fades and changes
+  var rot = document.querySelector('.rot'); if (!rot || calm) return;
+  var words = rot.dataset.words.split('|'), i = 0;
+  setInterval(function () {
+    rot.classList.add('out');
+    setTimeout(function () { i = (i + 1) % words.length; rot.textContent = words[i]; rot.classList.remove('out'); }, 450);
+  }, 2400);
+})();
+</script>
+<script src="../fx.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://questionpaper-app.github.io/sitemap.xml
