@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CBSE Class 11 Business Studies Question Paper Generator (2026-27) | QuestionPaper</title>
+<meta name="description" content="Make a CBSE Class 11 Business Studies question paper in about a minute: unit tests, term and half-yearly exams, chapter-wise, with answer key, school logo, Word and PDF. NCERT 2026-27 topics.">
+<link rel="canonical" href="https://questionpaper-app.github.io/cbse-class-11-business-studies-question-paper/">
+<meta property="og:title" content="CBSE Class 11 Business Studies Question Paper Generator (2026-27) | QuestionPaper">
+<meta property="og:description" content="Make a CBSE Class 11 Business Studies question paper in about a minute: unit tests, term and half-yearly exams, chapter-wise, with answer key, school logo, Word and PDF. NCERT 2026-27 topics.">
+<meta property="og:url" content="https://questionpaper-app.github.io/cbse-class-11-business-studies-question-paper/">
+<meta property="og:image" content="https://questionpaper-app.github.io/logo.png">
+<link rel="icon" href="../logo_icon.png">
+<style>
+:root{--bg:#ffffff;--fg:#1f2937;--muted:#6b7280;--line:#e5e7eb;--accent:#1d4ed8;--card:#f8fafc;--paper:#ffffff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f172a;--fg:#e5e7eb;--muted:#9ca3af;--line:#334155;--accent:#93c5fd;--card:#1e293b;--paper:#ffffff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--fg);text-decoration:none}
+.brand img{width:36px;height:36px}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+nav a{color:var(--fg);text-decoration:none}
+nav a:hover{color:var(--accent)}
+main{padding:28px 0 48px}
+h1{font-size:30px;line-height:1.25;margin:0 0 12px}
+h2{font-size:22px;margin:36px 0 10px}
+a{color:var(--accent)}
+.muted{color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.crumbs{font-size:14px;color:var(--muted);margin-bottom:10px}
+.crumbs a{color:var(--muted)}
+.paper{background:var(--paper);color:#111827;border:1px solid #d1d5db;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.12);
+  padding:28px 30px;margin:20px 0;font-family:"Times New Roman",Georgia,serif;font-size:15px;line-height:1.5;max-width:640px}
+.paper .school{text-align:center;font-weight:700;font-size:19px;letter-spacing:.5px}
+.paper .exam{text-align:center;font-weight:700;margin:2px 0 10px}
+.paper .meta{display:flex;justify-content:space-between;border-top:1.5px solid #111;border-bottom:1.5px solid #111;padding:4px 0;font-weight:700}
+.paper .sec{text-align:center;font-weight:700;margin:14px 0 2px}
+.paper .secnote{text-align:center;font-style:italic;font-size:14px;margin-bottom:8px}
+.paper .q{margin:8px 0 2px}
+.bfig{display:block;max-width:100%;height:auto;margin:4px 0 8px;background:#fff;border-radius:4px}
+.paper .mk{float:right;font-weight:700}
+.paper .opts{list-style:none;padding-left:22px;margin:0 0 6px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.paper .fade{text-align:center;color:#6b7280;font-style:italic;margin-top:12px;font-family:system-ui,sans-serif;font-size:13px}
+.caption{font-size:14px;color:var(--muted);margin-top:-8px}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--card)}
+td.n{text-align:center;white-space:nowrap}
+.sample{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}
+.sample .q{margin:0}
+.sample .mk{color:var(--muted);font-weight:600}
+.sample .opts{margin:6px 0 0}
+.sample .src{font-size:13px;color:var(--muted);margin-top:6px}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0;padding:0;list-style:none}
+.feats li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{font-weight:600;cursor:pointer}
+.mail{overflow-wrap:anywhere}
+/* Lively bits (17 Dec): rotating word, hooks, stats, compare; scroll effect + footer in site.css / fx.js */
+.rot{display:inline-block;color:var(--accent);transition:opacity .45s,transform .45s}
+.rot.out{opacity:0;transform:translateY(-8px)}
+.hooks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0}
+.hook{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.hook .ask{font-weight:700;font-size:17px;margin:0 0 4px}
+.hook .ans{margin:0;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.stat{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;background:linear-gradient(180deg,var(--card),transparent)}
+.stat b{display:block;font-size:30px;line-height:1.2;color:var(--accent)}
+.stat span{font-size:14px;color:var(--muted)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:12px 0}
+.vs div{padding:10px 14px;border-top:1px solid var(--line)}
+.vs .h{font-weight:700;border-top:0;background:var(--card)}
+.vs .us{background:rgba(29,78,216,.06)}
+.free{display:inline-block;font-weight:800;letter-spacing:.5px;color:#fff;padding:0 .45em;border-radius:6px;
+  background:linear-gradient(110deg,#16a34a 0%,#22c55e 40%,#bbf7d0 50%,#22c55e 60%,#16a34a 100%);background-size:250% 100%;
+  animation:shine 3s linear infinite;box-shadow:0 2px 8px rgba(22,163,74,.35);line-height:1.5}
+.paper .free{color:inherit;background:none;box-shadow:none;animation:none;padding:0;font-weight:inherit;letter-spacing:0}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce){.free{animation:none}.rot,.hook{transition:none}}
+@media (max-width:560px){th,td{padding:6px 6px;font-size:14px}.paper{padding:18px 14px}.paper .opts{grid-template-columns:1fr}h1{font-size:25px}}
+
+.paper .bar{display:inline-block;height:10px;border-radius:5px;background:#e5e7eb;vertical-align:middle}
+.chap{margin:4px 0 12px;padding-left:28px}.chap li{margin:2px 0}
+.kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.kind{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--card)}
+.kind b{display:block;font-size:17px}.kind span{color:var(--muted);font-size:14px}
+</style>
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a Class 11 Business Studies paper cost?", "acceptedAnswer": {"@type": "Answer", "text": "Every new account gets 4 free AI credits (no card needed), enough for 4 papers. After that, plans start at ₹49."}}, {"@type": "Question", "name": "Does it follow the NCERT 2026-27 syllabus?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You pick topics from the NCERT Class 11 Business Studies books, and the questions stay inside the topics you pick."}}, {"@type": "Question", "name": "Do I get an answer key?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can make an answer key for any paper, and also from a photo or PDF of a paper you already have."}}, {"@type": "Question", "name": "Can I add my school's name and logo?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add your school's name and logo once; they appear at the top of every paper. Papers download as Word (to edit) or PDF (to print)."}}, {"@type": "Question", "name": "Can I use my school's own exam pattern?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Save your school's sections and marks once under My exam patterns, and every paper follows it."}}]}</script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="../index.html"><img src="../logo_icon.png" alt="">QuestionPaper</a>
+<nav><a href="../index.html">Home</a><a href="../free-cbse-board-papers/">Board papers</a><a href="../pricing.html">Pricing</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="../index.html">Home</a> › CBSE › Class 11 › Business Studies</div>
+<h1>CBSE Class 11 Business Studies Question Paper Generator</h1>
+<p style="font-size:20px;margin:0 0 10px">Make a Class 11 Business Studies
+<span class="rot" data-words="unit test|half-yearly paper|MCQ test|worksheet|answer key">unit test</span>
+in about a minute.</p>
+<p>A <strong>Class 11 Business Studies</strong> paper from the topics you choose in the
+NCERT Class 11 Business Studies books, with an answer key and your school's name and logo.
+New questions every time. Download it as Word or PDF.</p>
+<div class="actions">
+<a class="btn" href="https://www.questionpaper.app/?from=website">Make a Class 11 Business Studies paper</a>
+</div>
+<p class="muted">New accounts get 4 <span class="free">FREE</span> AI credits, no card needed.</p>
+
+<div class="stats reveal">
+<div class="stat"><b>36</b><span>NCERT topics: pick any or all</span></div>
+<div class="stat"><b>20–80</b><span>marks: unit test to annual exam</span></div>
+<div class="stat"><b>~1 min</b><span>to a ready paper</span></div>
+<div class="stat"><b>0</b><span>repeats: fresh questions every time</span></div>
+</div>
+
+<h2 class="reveal">Sound familiar?</h2>
+<div class="hooks">
+<div class="hook reveal"><p class="ask">📚 Taught just 3 topics?</p><p class="ans">Tick only those. The paper never strays outside them.</p></div>
+<div class="hook reveal"><p class="ask">🎯 Only want MCQs?</p><p class="ans">Make an MCQ test or worksheet for one topic or many.</p></div>
+<div class="hook reveal"><p class="ask">📝 Half-yearly next week?</p><p class="ans">A full 80-mark paper in sections A to D, ready in about a minute.</p></div>
+<div class="hook reveal"><p class="ask">📸 Old paper, no answer key?</p><p class="ans">Upload a photo or PDF of it and get the answer key.</p></div>
+<div class="hook reveal"><p class="ask">🏫 Retyping the school header again?</p><p class="ans">Add your school name and logo once. It's on every paper after that.</p></div>
+<div class="hook reveal"><p class="ask">🔥 Need a tougher paper for toppers?</p><p class="ans">Choose case-study or application-based questions, and easy, medium or hard (hard with a paid plan).</p></div>
+</div>
+
+<h2 class="reveal">What your paper looks like</h2>
+<div class="paper reveal" role="img" aria-label="Layout of a Class 11 Business Studies paper">
+<div class="school">YOUR SCHOOL NAME</div>
+<div class="exam">HALF-YEARLY EXAMINATION 2026-27</div>
+<div class="meta"><span>Class 11 · Business Studies</span><span>Time: 3 hours</span><span>Max. Marks: 80</span></div>
+<div class="sec">SECTION – A</div>
+<div class="secnote">Questions 1 to 20 carry 1 mark each.</div>
+<p class="q"><b>1.</b> <span class="bar" style="width:82%"></span></p><p class="q"><b>2.</b> <span class="bar" style="width:64%"></span></p><p class="q"><b>3.</b> <span class="bar" style="width:90%"></span></p><p class="q"><b>4.</b> <span class="bar" style="width:55%"></span></p><p class="q"><b>5.</b> <span class="bar" style="width:74%"></span></p>
+<div class="fade">… 34 questions in all, Sections A to D</div>
+</div>
+<p class="caption">The questions are written new for the topics you pick, every time you make a paper.</p>
+
+<h2 class="reveal">Papers you can make</h2>
+<div class="kinds reveal">
+<div class="kind"><b>Practice test</b><span>20, 25, 30, 40, 50, 80 marks. MCQ, short answer, long answer or mixed.</span></div>
+<div class="kind"><b>Term exam</b><span>40 marks, Sections A to D.</span></div>
+<div class="kind"><b>Half-yearly / annual</b><span>80 marks, Sections A to D.</span></div>
+<div class="kind"><b>Your school's pattern</b><span>Save your own sections and marks once.</span></div>
+</div>
+
+<h2>Class 11 Business Studies paper pattern (80 marks)</h2>
+<table><tr><th>Section</th><th>Questions</th><th>Marks each</th><th>Total</th></tr><tr><td class='n'>A</td><td class='n'>20</td><td class='n'>1</td><td class='n'>20</td></tr><tr><td class='n'>B</td><td class='n'>4</td><td class='n'>3</td><td class='n'>12</td></tr><tr><td class='n'>C</td><td class='n'>6</td><td class='n'>4</td><td class='n'>24</td></tr><tr><td class='n'>D</td><td class='n'>4</td><td class='n'>6</td><td class='n'>24</td></tr><tr><th colspan='3'>Total</th><th class='n'>80</th></tr></table>
+<h2>Term exam pattern (40 marks)</h2>
+<table><tr><th>Section</th><th>Questions</th><th>Marks each</th><th>Total</th></tr><tr><td class='n'>A</td><td class='n'>10</td><td class='n'>1</td><td class='n'>10</td></tr><tr><td class='n'>B</td><td class='n'>5</td><td class='n'>2</td><td class='n'>10</td></tr><tr><td class='n'>C</td><td class='n'>4</td><td class='n'>3</td><td class='n'>12</td></tr><tr><td class='n'>D</td><td class='n'>2</td><td class='n'>4</td><td class='n'>8</td></tr><tr><th colspan='3'>Total</th><th class='n'>40</th></tr></table>
+
+<h2 class="reveal">Topics (NCERT Class 11 Business Studies books)</h2>
+<p>Choose the full syllabus or only the topics you have taught.</p>
+<p><b>Unit 1 Nature and Purpose of Business</b></p><ol class="chap" start="1"><li>History of trade and commerce in India</li><li>Business, profession and employment</li><li>Objectives of business</li><li>Classification of business activities</li><li>Business risk</li></ol><p><b>Unit 2 Forms of Business Organisations</b></p><ol class="chap" start="6"><li>Sole proprietorship</li><li>Partnership</li><li>Hindu Undivided Family business</li><li>Cooperative societies</li><li>Joint stock company</li><li>Formation of a company</li><li>Choice of form of business organisation</li></ol><p><b>Unit 3 Public, Private and Global Enterprises</b></p><ol class="chap" start="13"><li>Public and private sector enterprises</li><li>Forms of public sector enterprises</li><li>Global enterprises, joint ventures and PPP</li></ol><p><b>Unit 4 Business Services</b></p><ol class="chap" start="16"><li>Banking and digital payments</li><li>Insurance</li><li>Postal services</li></ol><p><b>Unit 5 Emerging Modes of Business</b></p><ol class="chap" start="19"><li>E-business</li></ol><p><b>Unit 6 Social Responsibility of Business and Business Ethics</b></p><ol class="chap" start="20"><li>Social responsibility of business</li><li>Business and environment protection</li><li>Business ethics</li></ol><p><b>Unit 7 Sources of Business Finance</b></p><ol class="chap" start="23"><li>Business finance: meaning and importance</li><li>Owners&#x27; funds</li><li>Borrowed funds</li></ol><p><b>Unit 8 Small Business and Enterprises</b></p><ol class="chap" start="26"><li>Entrepreneurship development and Start-up India</li><li>Intellectual property rights and entrepreneurship</li><li>Small scale enterprises (MSMED Act)</li><li>Government support: NSIC and DIC</li></ol><p><b>Unit 9 Internal Trade</b></p><ol class="chap" start="30"><li>Wholesale and retail trade</li><li>Types of retail trade</li><li>GST</li></ol><p><b>Unit 10 International Business</b></p><ol class="chap" start="33"><li>International trade: concept and benefits</li><li>Export and import procedure</li><li>Documents in international trade</li><li>World Trade Organization</li></ol>
+
+<h2 class="reveal">Why teachers use QuestionPaper</h2>
+<ul class="feats reveal">
+<li><strong>New questions every time</strong><br>Never the same paper twice.</li>
+<li><strong>Your topics only</strong><br>Questions stay inside the topics you tick.</li>
+<li><strong>Answer key</strong><br>For your paper, or from a photo of any paper.</li>
+<li><strong>Your school header</strong><br>Name and logo on every page, Word and PDF.</li>
+</ul>
+
+<h2>Questions teachers ask</h2>
+<details><summary>What does a Class 11 Business Studies paper cost?</summary><p>Every new account gets 4 <span class="free">FREE</span> AI credits (no card needed), enough for 4 papers. After that, plans start at ₹49.</p></details><details><summary>Does it follow the NCERT 2026-27 syllabus?</summary><p>Yes. You pick topics from the NCERT Class 11 Business Studies books, and the questions stay inside the topics you pick.</p></details><details><summary>Do I get an answer key?</summary><p>Yes. You can make an answer key for any paper, and also from a photo or PDF of a paper you already have.</p></details><details><summary>Can I add my school&#x27;s name and logo?</summary><p>Yes. Add your school&#x27;s name and logo once; they appear at the top of every paper. Papers download as Word (to edit) or PDF (to print).</p></details><details><summary>Can I use my school&#x27;s own exam pattern?</summary><p>Yes. Save your school&#x27;s sections and marks once under My exam patterns, and every paper follows it.</p></details>
+
+<div class="actions"><a class="btn" href="https://www.questionpaper.app/?from=website">Open QuestionPaper</a></div>
+
+</div></main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a class="fb" href="../index.html"><img src="../logo_icon.png" alt="">QuestionPaper</a>
+<p>Question papers, worksheets and answer keys for CBSE teachers, Grades 1 to 12.</p>
+<a class="foot-btn" href="https://www.questionpaper.app/?from=website">Open the app &rarr;</a></div>
+<div><h4>QuestionPaper</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../pricing.html">Pricing</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+<div><h4>Policies</h4><ul><li><a href="../terms.html">Terms of Service</a></li><li><a href="../privacy.html">Privacy Policy</a></li><li><a href="../refunds.html">Cancellation &amp; Refund Policy</a></li><li><a href="../shipping.html">Shipping &amp; Delivery Policy</a></li></ul></div>
+<div><h4>Get in touch</h4><ul><li><a class="mail" href="mailto:questionpapercbse.app@gmail.com">questionpapercbse.app@<wbr>gmail.com</a></li><li>Chennai, India</li></ul></div>
+</div>
+<div class="foot-bottom"><span>&copy; 2026 QuestionPaper</span><span>Not affiliated with or endorsed by CBSE or any other board.</span></div>
+</div></footer>
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var rot = document.querySelector('.rot');
+  if (!rot || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var words = rot.dataset.words.split('|'), i = 0;
+  setInterval(function () {
+    rot.classList.add('out');
+    setTimeout(function () { i = (i + 1) % words.length; rot.textContent = words[i]; rot.classList.remove('out'); }, 450);
+  }, 2400);
+})();
+</script>
+<script src="../fx.js"></script>
+</body>
+</html>
