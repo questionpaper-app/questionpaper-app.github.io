@@ -12,112 +12,262 @@
 <meta property="og:image" content="https://questionpaper-app.github.io/logo.png">
 <link rel="icon" href="../logo_icon.png">
 <style>
-:root{--bg:#ffffff;--fg:#1f2937;--muted:#6b7280;--line:#e5e7eb;--accent:#1d4ed8;--card:#f8fafc;--paper:#ffffff}
-@media (prefers-color-scheme:dark){:root{--bg:#0f172a;--fg:#e5e7eb;--muted:#9ca3af;--line:#334155;--accent:#93c5fd;--card:#1e293b;--paper:#ffffff}}
+/* 21 Dec 2026 redesign (owner's pictures): light page, rounded hero, icon cards,
+   pattern boxes, blue banner. Same colours as the home page. */
+:root{--bg:#fff;--fg:#111a3a;--text:#374151;--muted:#6b7280;--line:#e3e8f4;--accent:#1d4ed8;--accent2:#7c5cf0;--soft:#f4f6fe;--card:#fff;--paper:#fff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:860px;margin:0 auto;padding:0 16px}
-header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--fg);text-decoration:none}
-.brand img{width:36px;height:36px}
-nav{display:flex;flex-wrap:wrap;gap:4px 16px}
-nav a{color:var(--fg);text-decoration:none}
-nav a:hover{color:var(--accent)}
-main{padding:28px 0 48px}
-h1{font-size:30px;line-height:1.25;margin:0 0 12px}
-h2{font-size:22px;margin:36px 0 10px}
+img{max-width:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:var(--fg);text-decoration:none}
+.brand img{width:40px;height:40px}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--fg);text-decoration:none;font-size:16px;padding:7px 15px;border-radius:999px}
+nav a:hover{color:var(--accent);background:#f0f4ff}
+nav a.on{background:#e6edff;color:var(--accent);font-weight:600}
+main{padding:14px 0 10px}
+h1,h2,h3{color:var(--fg)}
 a{color:var(--accent)}
 .muted{color:var(--muted)}
-.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600}
-.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
-.crumbs{font-size:14px;color:var(--muted);margin-bottom:10px}
+.crumbs{font-size:14px;color:var(--muted);margin:4px 0 10px}
 .crumbs a{color:var(--muted)}
-.paper{background:var(--paper);color:#111827;border:1px solid #d1d5db;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.12);
-  padding:28px 30px;margin:20px 0;font-family:"Times New Roman",Georgia,serif;font-size:15px;line-height:1.5;max-width:640px}
-.paper .school{text-align:center;font-weight:700;font-size:19px;letter-spacing:.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:26px;padding:40px 44px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;
+  background:radial-gradient(circle at 88% 15%,#dbe4ff 0,transparent 42%),radial-gradient(circle at 70% 110%,#e6dcff 0,transparent 45%),linear-gradient(135deg,#eef2ff,#f6f4ff 55%,#eef4ff)}
+.chip{display:inline-block;background:#dbe5ff;color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.05em;padding:5px 15px;border-radius:999px;text-transform:uppercase}
+.chip.green{background:#16a34a;color:#fff;font-size:20px;letter-spacing:.06em;border-radius:10px;padding:2px 14px;box-shadow:0 4px 12px rgba(22,163,74,.3)}
+.hero h1{font-size:44px;line-height:1.14;margin:14px 0 14px;letter-spacing:-.6px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:19px;margin:0 0 22px;color:#1f2a4a;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid var(--accent);
+  box-shadow:0 8px 20px -8px rgba(29,78,216,.6)}
+.btn:hover{background:#1e40af;border-color:#1e40af}
+.btn.ghost{background:#fff;color:var(--accent);box-shadow:none}
+.btn.ghost:hover{background:#eef2ff}
+.ticks{margin:18px 0 0;font-size:15px;color:#1f2a4a;display:flex;align-items:center;gap:8px}
+.ticks::before{content:"\2713";flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#22c55e;color:#fff;font-weight:900;font-size:13px}
+.art{position:relative;min-height:320px}
+.art .paper{transform:rotate(3deg);max-height:400px;overflow:hidden;margin:6px 10px 0 18px;font-size:14px;padding:22px 24px;
+  -webkit-mask-image:linear-gradient(#000 76%,transparent);mask-image:linear-gradient(#000 76%,transparent)}
+.art .cap{position:absolute;right:-6px;top:-18px;font-size:64px;transform:rotate(12deg);filter:drop-shadow(0 8px 10px rgba(17,26,58,.25));z-index:2}
+.art .sico{position:absolute;right:4px;bottom:6px;font-size:58px;font-weight:800;color:var(--accent);z-index:2;filter:drop-shadow(0 8px 12px rgba(29,78,216,.25))}
+.mini{position:absolute;width:150px;height:196px;background:#fff;border-radius:12px;box-shadow:0 16px 34px -10px rgba(29,78,216,.35);padding:16px 16px}
+.mini b{display:block;text-align:center;font-weight:800;color:#1f2a4a;letter-spacing:.04em;margin-bottom:10px}
+.mini i{display:block;height:7px;border-radius:4px;background:#dfe5f5;margin:10px 0}
+.mini i:nth-child(odd){width:68%}
+.m1{left:4%;top:70px;transform:rotate(-12deg)}.m2{left:31%;top:34px;z-index:1}.m3{left:58%;top:70px;transform:rotate(12deg)}
+.swirl{position:absolute;font-size:50px;color:var(--accent);font-weight:700;line-height:1}
+.sw1{left:-2%;top:150px}.sw2{left:40%;bottom:-6px}.sw3{left:32%;top:-4px;font-size:40px}
+/* strip */
+.strip{margin:22px 0 8px;background:linear-gradient(90deg,#eef0ff,#f4f0ff);border:1px solid #e2e4fb;border-radius:18px;padding:16px 20px;text-align:center}
+.strip b{display:block;font-size:22px;color:var(--fg);line-height:1.3}
+.strip ul{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 0;padding:0;margin:8px 0 0}
+.strip li{padding:0 22px;color:#1f2a4a}
+.strip li+li{border-left:1px solid #c9cdf0}
+.strip li span{margin-right:8px}
+/* headings */
+.ht{display:flex;align-items:center;gap:16px;font-size:28px;margin:34px 0 14px}
+.ht::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#dfe4fb,transparent)}
+.ht small{font-size:15px;font-weight:500;color:var(--muted)}
+/* icon circles */
+.ico{flex:none;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:25px;font-weight:800;background:var(--tint);color:var(--ink)}
+.t0{--tint:#e0ecff;--ink:#1d4ed8}.t1{--tint:#dcf5e5;--ink:#15803d}.t2{--tint:#ece6ff;--ink:#6d28d9}.t3{--tint:#fff1d6;--ink:#b45309}.t4{--tint:#ffe4ea;--ink:#be123c}
+/* subject cards */
+.subjs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.subjs.five{grid-template-columns:repeat(5,1fr);gap:12px}
+.subj{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;text-decoration:none;color:var(--fg);
+  box-shadow:0 2px 10px rgba(17,26,58,.04);transition:transform .3s,box-shadow .3s,border-color .3s}
+.subj:hover{transform:translateY(-4px);border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
+.subj b{display:block;font-size:18px;font-weight:600;line-height:1.3}
+.subj div span{color:var(--muted);font-size:14.5px}
+.five .subj{gap:12px;padding:12px 12px}
+.five .ico{width:42px;height:42px;font-size:21px}
+.five .subj b{font-size:15.5px}.five .subj div span{font-size:13.5px}
+/* more classes */
+.more{position:relative;margin:30px 0 8px;background:linear-gradient(90deg,#eef0ff,#f4f1ff);border:1px solid #e2e4fb;border-radius:20px;padding:22px 160px 22px 26px}
+.more h2{margin:0 0 12px;font-size:24px}
+.more .books{position:absolute;right:26px;top:50%;transform:translateY(-50%);font-size:80px}
+.mrow{display:grid;grid-template-columns:1fr 1.3fr;gap:24px}
+.mcol{display:flex;gap:14px;align-items:flex-start}
+.mcol+.mcol{border-left:1px solid #cfd3f3;padding-left:24px}
+.pill{flex:none;background:#e3e0ff;color:#3b2fa8;border-radius:18px;padding:6px 12px;text-align:center;font-size:13px;font-weight:600;line-height:1.2}
+.pill b{display:block;font-size:22px}
+.mcol p{margin:0 0 6px;font-weight:600;color:var(--fg)}
+.links{font-size:14px;line-height:1.9}
+.links a{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:1px 11px;margin:0 4px 4px 0;text-decoration:none}
+.links a:hover{border-color:var(--accent)}
+.links em{font-style:normal;font-weight:700;color:var(--fg);margin-right:4px}
+/* steps */
+.steps{display:flex;align-items:stretch;gap:12px}
+.st{flex:1;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.st .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800}
+.st .big{display:block;font-size:38px;line-height:1.3;margin:4px 0}
+.st b{display:block;color:var(--fg);font-size:17px}
+.st span{font-size:14px;color:var(--muted)}
+.arrow{align-self:center;color:var(--accent);font-size:28px;font-weight:700}
+/* faq */
+.faq{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.faq details{border:0;border-radius:0;margin:0;padding:13px 22px}
+.faq details+details{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;font-weight:500;color:var(--fg);display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"\2304";color:var(--muted);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(180deg)}
+.faq details p{margin:8px 0 2px;color:var(--text)}
+/* banner */
+.cta{display:flex;align-items:center;gap:24px;flex-wrap:wrap;background:linear-gradient(100deg,#1d4ed8,#2563eb 55%,#4f46e5);color:#fff;border-radius:22px;padding:22px 30px;margin:40px 0 10px;
+  box-shadow:0 20px 40px -20px rgba(29,78,216,.6)}
+.cta .cup{font-size:46px;padding-right:24px;border-right:1px solid rgba(255,255,255,.35)}
+.cta p{flex:1;font-size:22px;font-weight:700;margin:0;color:#fff;min-width:240px}
+.cta .btn{background:#fff;color:var(--accent);border-color:#fff}
+.cta .btn:hover{background:#e0e7ff}
+.legal{font-size:13px;color:var(--muted);margin:6px 0 0}
+/* chapters */
+.chaps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ghead{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;font-weight:700;color:#3b4a75;font-size:14.5px;
+  border-bottom:1px dashed #d5dbef;padding:10px 2px 4px;margin-top:4px}
+.ghead span:last-child{color:var(--accent);white-space:nowrap}
+.chap{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:11px 13px;background:#fff;font-size:15px;color:var(--fg);line-height:1.35;
+  transition:transform .3s,box-shadow .3s,border-color .3s}
+.chap:hover{transform:translateY(-3px);border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
+.chap .ico{width:40px;height:40px;font-size:15px}
+/* pattern */
+.pattern{display:grid;grid-template-columns:230px 1fr;gap:18px;align-items:center;margin:34px 0 0;background:linear-gradient(90deg,#eef0ff,#f4f1ff);border:1px solid #e2e4fb;border-radius:20px;padding:18px}
+.pattern h2{margin:0;font-size:22px;line-height:1.25}
+.pattern h2 span{display:block;font-size:15px;font-weight:600;color:#3b4a75;margin-top:4px}
+.pattern p{margin:8px 0 0;font-size:14px;color:var(--muted)}
+.secs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.sbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-size:14px;display:flex;flex-direction:column;gap:2px}
+.sbox b{color:var(--fg);font-size:15px}
+.sbox small{color:var(--muted);font-size:13px}
+.sbox em{font-style:normal;margin-top:auto;border-top:1px solid var(--line);padding-top:6px;font-weight:700;color:var(--fg)}
+.pnote{font-size:14px;color:var(--muted);margin:8px 4px 0}
+/* two panels */
+.duo{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;margin:34px 0 0;align-items:start}
+.panel{border:1px solid var(--line);border-radius:20px;padding:0 22px 20px;background:#fff;box-shadow:0 6px 20px -12px rgba(17,26,58,.15)}
+.panel .tab{display:inline-block;background:#e6e9ff;color:#1e2a8a;font-weight:700;font-size:18px;padding:7px 18px;border-radius:0 0 14px 14px;margin:0 0 10px}
+.panel .sample{border:0;border-bottom:1px dashed var(--line);border-radius:0;padding:12px 0;margin:0;background:none;font-family:Georgia,"Times New Roman",serif;font-size:16px;color:#111827}
+.panel .sample:hover{transform:none;box-shadow:none}
+.panel .sample .q{margin:0}
+.panel .sample .mk{color:var(--muted);font-weight:600;font-family:system-ui,sans-serif;font-size:14px}
+.panel .sample .opts{margin:6px 0 0;padding-left:20px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.panel .src{font-size:12.5px;color:var(--muted);font-family:system-ui,sans-serif;margin-top:4px}
+.panel .cap2{font-size:13px;color:var(--muted);margin:12px 0}
+.vs2{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
+.col{background:var(--soft);border-radius:14px;padding:14px;height:100%}
+.col.us{background:#eef4ff;border:1px solid #d6e2ff}
+.col h3{margin:0 0 8px;font-size:15.5px}
+.col.us h3{color:var(--accent);font-size:17px}
+.col ul{list-style:none;margin:0;padding:0;font-size:14px;color:var(--fg)}
+.col li{display:flex;gap:8px;margin:0 0 8px;line-height:1.35}
+.col li::before{content:"\2715";flex:none;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#ef4444;color:#fff;font-size:10px;font-weight:900;margin-top:1px}
+.col.us li::before{content:"\2713";background:#22c55e}
+.vs2 .arrow{font-size:24px}
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kind{background:var(--soft);border-radius:14px;padding:12px 14px}
+.kind b{display:block;color:var(--fg)}.kind span{color:var(--muted);font-size:14px}
+/* the paper picture */
+.paper{background:var(--paper);color:#111827;border:1px solid #d1d5db;border-radius:8px;box-shadow:0 18px 40px -14px rgba(17,26,58,.35);
+  padding:28px 30px;font-family:"Times New Roman",Georgia,serif;font-size:15px;line-height:1.5}
+.paper .school{text-align:center;font-weight:700;font-size:18px;letter-spacing:.5px}
 .paper .exam{text-align:center;font-weight:700;margin:2px 0 10px}
-.paper .meta{display:flex;justify-content:space-between;border-top:1.5px solid #111;border-bottom:1.5px solid #111;padding:4px 0;font-weight:700}
+.paper .meta{display:flex;justify-content:space-between;gap:8px;border-top:1.5px solid #111;border-bottom:1.5px solid #111;padding:4px 0;font-weight:700}
 .paper .sec{text-align:center;font-weight:700;margin:14px 0 2px}
-.paper .secnote{text-align:center;font-style:italic;font-size:14px;margin-bottom:8px}
+.paper .secnote{text-align:center;font-style:italic;font-size:13px;margin-bottom:8px}
 .paper .q{margin:8px 0 2px}
-.bfig{display:block;max-width:100%;height:auto;margin:4px 0 8px;background:#fff;border-radius:4px}
 .paper .mk{float:right;font-weight:700}
 .paper .opts{list-style:none;padding-left:22px;margin:0 0 6px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
-.paper .fade{text-align:center;color:#6b7280;font-style:italic;margin-top:12px;font-family:system-ui,sans-serif;font-size:13px}
-.caption{font-size:14px;color:var(--muted);margin-top:-8px}
-table{border-collapse:collapse;width:100%;margin:8px 0}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-th{background:var(--card)}
-td.n{text-align:center;white-space:nowrap}
-.sample{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}
-.sample .q{margin:0}
-.sample .mk{color:var(--muted);font-weight:600}
-.sample .opts{margin:6px 0 0}
-.sample .src{font-size:13px;color:var(--muted);margin-top:6px}
-.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0;padding:0;list-style:none}
-.feats li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
-details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}
-summary{font-weight:600;cursor:pointer}
+.paper .bar{display:inline-block;height:9px;border-radius:5px;background:#e5e7eb;vertical-align:middle}
+.bfig{display:block;max-width:100%;height:auto;margin:4px 0 8px;background:#fff;border-radius:4px}
 .mail{overflow-wrap:anywhere}
-/* Lively bits (17 Dec): rotating word, hooks, stats, compare; scroll effect + footer in site.css / fx.js */
-.rot{display:inline-block;color:var(--accent);transition:opacity .45s,transform .45s}
-.rot.out{opacity:0;transform:translateY(-8px)}
-.hooks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0}
-.hook{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-.hook .ask{font-weight:700;font-size:17px;margin:0 0 4px}
-.hook .ans{margin:0;color:var(--muted)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
-.stat{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;background:linear-gradient(180deg,var(--card),transparent)}
-.stat b{display:block;font-size:30px;line-height:1.2;color:var(--accent)}
-.stat span{font-size:14px;color:var(--muted)}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:12px 0}
-.vs div{padding:10px 14px;border-top:1px solid var(--line)}
-.vs .h{font-weight:700;border-top:0;background:var(--card)}
-.vs .us{background:rgba(29,78,216,.06)}
-.free{display:inline-block;font-weight:800;letter-spacing:.5px;color:#fff;padding:0 .45em;border-radius:6px;
-  background:linear-gradient(110deg,#16a34a 0%,#22c55e 40%,#bbf7d0 50%,#22c55e 60%,#16a34a 100%);background-size:250% 100%;
-  animation:shine 3s linear infinite;box-shadow:0 2px 8px rgba(22,163,74,.35);line-height:1.5}
-.paper .free{color:inherit;background:none;box-shadow:none;animation:none;padding:0;font-weight:inherit;letter-spacing:0}
-@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
-@media (prefers-reduced-motion:reduce){.free{animation:none}.rot,.hook{transition:none}}
-@media (max-width:560px){th,td{padding:6px 6px;font-size:14px}.paper{padding:18px 14px}.paper .opts{grid-template-columns:1fr}h1{font-size:25px}}
-
-.subjs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
-.subj{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--fg)}
-.subj b{display:block;font-size:18px;color:var(--accent)}
-.subj span{font-size:14px;color:var(--muted)}
-.subj:hover{border-color:var(--accent)}</style>
+.hero>*,.duo>*,.pattern>*,.mrow>*,.mcol>div,.chap,.subj>div{min-width:0}
+.chap,.subj b{overflow-wrap:anywhere}
+@media (max-width:980px){
+ .hero{grid-template-columns:minmax(0,1fr);padding:30px 26px}
+ .art{min-height:0}.hero-hub .art{min-height:300px}
+ .subjs,.subjs.five{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .chaps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .duo,.pattern,.mrow{grid-template-columns:minmax(0,1fr)}
+ .mcol+.mcol{border-left:0;padding-left:0}
+ .more{padding-right:26px}.more .books{display:none}
+ .steps{flex-direction:column}.steps .arrow{transform:rotate(90deg)}
+}
+@media (max-width:560px){
+ body{font-size:15.5px}
+ .hero{padding:24px 18px;border-radius:20px}
+ .hero h1{font-size:31px}
+ .hero .lead{font-size:17px}
+ .btn{width:100%;justify-content:center}
+ .subjs,.subjs.five,.chaps,.kinds{grid-template-columns:minmax(0,1fr)}
+ .art .paper{margin:6px 0 0;padding:16px 14px}.paper .opts,.panel .sample .opts{grid-template-columns:1fr}
+ .vs2{grid-template-columns:1fr}.vs2 .arrow{transform:rotate(90deg);text-align:center}
+ .strip li{padding:0 10px}.strip li+li{border-left:0}
+ .cta{padding:20px}.cta .cup{display:none}.cta p{font-size:19px}
+ .ht{font-size:24px}
+ nav a{padding:6px 10px;font-size:15px}
+ .mini{width:118px;height:160px}
+}
+</style>
 <link rel="stylesheet" href="../site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are these board papers really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Practice papers made from real CBSE board questions for Class 10 and 12 are free and don't use any AI credits. You only need a free account."}}, {"@type": "Question", "name": "Which years are the questions from?", "acceptedAnswer": {"@type": "Answer", "text": "From the CBSE board exams of recent years (most subjects 2023 to 2026, including compartment papers). Each question shows its year on the paper."}}, {"@type": "Question", "name": "Is every paper the same?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each paper picks a new mix of board questions in the full CBSE pattern, so you can make as many different practice papers as you need."}}, {"@type": "Question", "name": "Can I get a new paper that is not from past papers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. QuestionPaper can also write a fresh AI paper in the board pattern, for any class from 1 to 12. New accounts get 4 free AI credits."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are these board papers really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Practice papers made from real CBSE board questions for Class 10 and 12 are free and don't use any AI credits. You only need a free account."}}, {"@type": "Question", "name": "Which years are the questions from?", "acceptedAnswer": {"@type": "Answer", "text": "From the CBSE board exams of recent years (most subjects 2023 to 2026, including compartment papers). Each question shows its year on the paper."}}, {"@type": "Question", "name": "Is every paper the same?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each paper picks a new mix of board questions in the full CBSE pattern, so you can make as many different practice papers as you need."}}, {"@type": "Question", "name": "Can I download papers in PDF or Word?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every paper downloads as Word (to edit) or PDF (to print), with your school's name and logo at the top."}}, {"@type": "Question", "name": "Can I get a new paper that is not from past papers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. QuestionPaper can also write a fresh AI paper in the board pattern, for any class from 1 to 12. New accounts get 4 free AI credits."}}]}</script>
 </head>
 <body>
 <header><div class="wrap">
 <a class="brand" href="../index.html"><img src="../logo_icon.png" alt="">QuestionPaper</a>
-<nav><a href="../index.html">Home</a><a href="../free-cbse-board-papers/">Board papers</a><a href="../pricing.html">Pricing</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+<nav><a href="../index.html">Home</a><a href="../free-cbse-board-papers/" class="on">Board papers</a><a href="../pricing.html">Pricing</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
 </div></header>
 <main><div class="wrap">
-<div class="crumbs"><a href="../index.html">Home</a> › CBSE board papers</div>
-<h1><span class="free">FREE</span> CBSE Board Papers for Class 10 and 12</h1>
-<p style="font-size:20px;margin:0 0 10px">Practice papers made from <strong>11,254 real CBSE board questions</strong>.</p>
-<p>Pick a subject and get a full board-pattern practice paper in seconds: real questions from
-past CBSE board exams, mixed into a new paper every time, with your school's name and logo.
-Download it as Word or PDF. <span class="free">FREE</span>, no credits used.</p>
-<div class="actions"><a class="btn" href="https://www.questionpaper.app/?from=website">Make a <span class="free">FREE</span> board paper</a></div>
-<h2 class="reveal">Class 10</h2><div class="subjs"><a class="subj reveal" href="../cbse-class-10-science-question-paper/"><b>Science</b><span>1,225 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-10-maths-question-paper/"><b>Maths</b><span>769 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-10-social-science-question-paper/"><b>Social Science</b><span>1,259 board questions, 2022–2026</span></a><a class="subj reveal" href="../cbse-class-10-english-question-paper/"><b>English</b><span>471 board questions, 2022–2026</span></a><a class="subj reveal" href="../cbse-class-10-tamil-question-paper/"><b>Tamil</b><span>280 board questions, 2024–2026</span></a><a class="subj reveal" href="../cbse-class-10-hindi-question-paper/"><b>Hindi</b><span>464 board questions, 2024–2026</span></a></div><h2 class="reveal">Class 12</h2><div class="subjs"><a class="subj reveal" href="../cbse-class-12-physics-question-paper/"><b>Physics</b><span>832 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-12-chemistry-question-paper/"><b>Chemistry</b><span>1,038 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-12-biology-question-paper/"><b>Biology</b><span>964 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-12-maths-question-paper/"><b>Maths</b><span>729 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-12-applied-maths-question-paper/"><b>Applied Maths</b><span>216 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-12-computer-science-question-paper/"><b>Computer Science</b><span>181 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-12-accountancy-question-paper/"><b>Accountancy</b><span>798 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-12-business-studies-question-paper/"><b>Business Studies</b><span>692 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-12-economics-question-paper/"><b>Economics</b><span>751 board questions, 2023–2026</span></a><a class="subj reveal" href="../cbse-class-12-english-question-paper/"><b>English</b><span>585 board questions, 2024–2026</span></a></div>
-<h2 class="reveal">Other classes</h2>
-<p>No board exam for these classes, so no board papers: QuestionPaper writes a new paper from the chapters you pick.</p>
-<h3>Class 6</h3><div class="subjs"><a class="subj reveal" href="../cbse-class-6-maths-question-paper/"><b>Maths</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-6-science-question-paper/"><b>Science</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-6-social-science-question-paper/"><b>Social Science</b><span>Unit tests, term and half-yearly papers</span></a></div><h3>Class 7</h3><div class="subjs"><a class="subj reveal" href="../cbse-class-7-maths-question-paper/"><b>Maths</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-7-science-question-paper/"><b>Science</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-7-social-science-question-paper/"><b>Social Science</b><span>Unit tests, term and half-yearly papers</span></a></div><h3>Class 8</h3><div class="subjs"><a class="subj reveal" href="../cbse-class-8-maths-question-paper/"><b>Maths</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-8-science-question-paper/"><b>Science</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-8-social-science-question-paper/"><b>Social Science</b><span>Unit tests, term and half-yearly papers</span></a></div><h3>Class 9</h3><div class="subjs"><a class="subj reveal" href="../cbse-class-9-maths-question-paper/"><b>Maths</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-9-science-question-paper/"><b>Science</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-9-social-science-question-paper/"><b>Social Science</b><span>Unit tests, term and half-yearly papers</span></a></div><h3>Class 11</h3><div class="subjs"><a class="subj reveal" href="../cbse-class-11-maths-question-paper/"><b>Maths</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-physics-question-paper/"><b>Physics</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-chemistry-question-paper/"><b>Chemistry</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-biology-question-paper/"><b>Biology</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-accountancy-question-paper/"><b>Accountancy</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-economics-question-paper/"><b>Economics</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-computer-science-question-paper/"><b>Computer Science</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-applied-maths-question-paper/"><b>Applied Maths</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-business-studies-question-paper/"><b>Business Studies</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-legal-studies-question-paper/"><b>Legal Studies</b><span>Unit tests, term and half-yearly papers</span></a><a class="subj reveal" href="../cbse-class-11-psychology-question-paper/"><b>Psychology</b><span>Unit tests, term and half-yearly papers</span></a></div>
-<h2 class="reveal">How it works</h2>
-<ul class="feats reveal">
-<li><strong>1. Choose class and subject</strong><br>Class 10 or 12, any subject above.</li>
-<li><strong>2. Pick the paper</strong><br>Full board paper or a shorter test.</li>
-<li><strong>3. Download</strong><br>Word to edit, or PDF to print.</li>
-</ul>
-<h2>Questions teachers ask</h2>
-<details><summary>Are these board papers really <span class="free">FREE</span>?</summary><p>Yes. Practice papers made from real CBSE board questions for Class 10 and 12 are <span class="free">FREE</span> and don&#x27;t use any AI credits. You only need a <span class="free">FREE</span> account.</p></details><details><summary>Which years are the questions from?</summary><p>From the CBSE board exams of recent years (most subjects 2023 to 2026, including compartment papers). Each question shows its year on the paper.</p></details><details><summary>Is every paper the same?</summary><p>No. Each paper picks a new mix of board questions in the full CBSE pattern, so you can make as many different practice papers as you need.</p></details><details><summary>Can I get a new paper that is not from past papers?</summary><p>Yes. QuestionPaper can also write a fresh AI paper in the board pattern, for any class from 1 to 12. New accounts get 4 <span class="free">FREE</span> AI credits.</p></details>
-<div class="actions"><a class="btn" href="https://www.questionpaper.app/?from=website">Open QuestionPaper</a></div>
+
+<section class="hero hero-hub">
+<div>
+<span class="chip green">FREE</span>
+<h1>11,254 Real <em>CBSE</em> Board Questions. A New Practice Paper Every Time.</h1>
+<p class="lead">Free CBSE board papers for Class 10 and 12: past board questions are shuffled into fresh
+CBSE-pattern practice papers, with your school's name and logo. No credits used.</p>
+<div class="btns">
+<a class="btn" href="https://www.questionpaper.app/?from=website">✏️ Create a FREE Board Paper &rarr;</a>
+<a class="btn ghost" href="#subjects">▦ Explore Subjects</a>
+</div>
+</div>
+<div class="art" aria-hidden="true">
+<div class="mini m1"><b>CBSE</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mini m2"><b>CBSE</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mini m3"><b>CBSE</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<span class="cap">🎓</span><span class="swirl sw1">↻</span><span class="swirl sw2">⟲</span>
+</div>
+</section>
+
+<div class="strip reveal"><b>Same trusted CBSE questions. Different combinations. Every time.</b><ul><li><span aria-hidden="true">🗂️</span>Real past-board questions</li><li><span aria-hidden="true">🔀</span>Fresh shuffled papers</li><li><span aria-hidden="true">🛡️</span>Build exam confidence</li></ul></div>
+
+<div id="subjects"></div>
+<h2 class="ht reveal">Class 10</h2><div class="subjs reveal"><a class="subj" href="../cbse-class-10-science-question-paper/"><span class="ico t0" aria-hidden="true">🧪</span><div><b>Science</b><span>1,225 questions · 2023–2026</span></div></a><a class="subj" href="../cbse-class-10-maths-question-paper/"><span class="ico t1" aria-hidden="true">🧮</span><div><b>Maths</b><span>769 questions · 2023–2026</span></div></a><a class="subj" href="../cbse-class-10-social-science-question-paper/"><span class="ico t0" aria-hidden="true">🌍</span><div><b>Social Science</b><span>1,259 questions · 2022–2026</span></div></a><a class="subj" href="../cbse-class-10-english-question-paper/"><span class="ico t3" aria-hidden="true">📖</span><div><b>English</b><span>471 questions · 2022–2026</span></div></a><a class="subj" href="../cbse-class-10-tamil-question-paper/"><span class="ico t0" aria-hidden="true">த</span><div><b>Tamil</b><span>280 questions · 2024–2026</span></div></a><a class="subj" href="../cbse-class-10-hindi-question-paper/"><span class="ico t1" aria-hidden="true">अ</span><div><b>Hindi</b><span>464 questions · 2024–2026</span></div></a></div><h2 class="ht reveal">Class 12</h2><div class="subjs five reveal"><a class="subj" href="../cbse-class-12-physics-question-paper/"><span class="ico t2" aria-hidden="true">⚛️</span><div><b>Physics</b><span>832 questions</span></div></a><a class="subj" href="../cbse-class-12-chemistry-question-paper/"><span class="ico t0" aria-hidden="true">⚗️</span><div><b>Chemistry</b><span>1,038 questions</span></div></a><a class="subj" href="../cbse-class-12-biology-question-paper/"><span class="ico t1" aria-hidden="true">🌿</span><div><b>Biology</b><span>964 questions</span></div></a><a class="subj" href="../cbse-class-12-maths-question-paper/"><span class="ico t1" aria-hidden="true">🧮</span><div><b>Maths</b><span>729 questions</span></div></a><a class="subj" href="../cbse-class-12-applied-maths-question-paper/"><span class="ico t0" aria-hidden="true">📐</span><div><b>Applied Maths</b><span>216 questions</span></div></a><a class="subj" href="../cbse-class-12-computer-science-question-paper/"><span class="ico t0" aria-hidden="true">💻</span><div><b>Computer Science</b><span>181 questions</span></div></a><a class="subj" href="../cbse-class-12-accountancy-question-paper/"><span class="ico t3" aria-hidden="true">📊</span><div><b>Accountancy</b><span>798 questions</span></div></a><a class="subj" href="../cbse-class-12-business-studies-question-paper/"><span class="ico t4" aria-hidden="true">💼</span><div><b>Business Studies</b><span>692 questions</span></div></a><a class="subj" href="../cbse-class-12-economics-question-paper/"><span class="ico t3" aria-hidden="true">₹</span><div><b>Economics</b><span>751 questions</span></div></a><a class="subj" href="../cbse-class-12-english-question-paper/"><span class="ico t3" aria-hidden="true">📖</span><div><b>English</b><span>585 questions</span></div></a></div>
+
+<section class="more reveal">
+<h2>More classes, more practice</h2>
+<div class="mrow">
+<div class="mcol"><span class="pill">Classes<b>6–9</b></span><div><p>Unit test, term and half-yearly papers</p>
+<div class="links"><div><em>Class 6</em><a href="../cbse-class-6-maths-question-paper/">Maths</a><a href="../cbse-class-6-science-question-paper/">Science</a><a href="../cbse-class-6-social-science-question-paper/">Social Science</a></div><div><em>Class 7</em><a href="../cbse-class-7-maths-question-paper/">Maths</a><a href="../cbse-class-7-science-question-paper/">Science</a><a href="../cbse-class-7-social-science-question-paper/">Social Science</a></div><div><em>Class 8</em><a href="../cbse-class-8-maths-question-paper/">Maths</a><a href="../cbse-class-8-science-question-paper/">Science</a><a href="../cbse-class-8-social-science-question-paper/">Social Science</a></div><div><em>Class 9</em><a href="../cbse-class-9-maths-question-paper/">Maths</a><a href="../cbse-class-9-science-question-paper/">Science</a><a href="../cbse-class-9-social-science-question-paper/">Social Science</a></div></div></div></div>
+<div class="mcol"><span class="pill">Class<b>11</b></span><div><p>Subject practice papers</p>
+<div class="links"><div><em>Class 11</em><a href="../cbse-class-11-maths-question-paper/">Maths</a><a href="../cbse-class-11-physics-question-paper/">Physics</a><a href="../cbse-class-11-chemistry-question-paper/">Chemistry</a><a href="../cbse-class-11-biology-question-paper/">Biology</a><a href="../cbse-class-11-accountancy-question-paper/">Accountancy</a><a href="../cbse-class-11-economics-question-paper/">Economics</a><a href="../cbse-class-11-computer-science-question-paper/">Computer Science</a><a href="../cbse-class-11-applied-maths-question-paper/">Applied Maths</a><a href="../cbse-class-11-business-studies-question-paper/">Business Studies</a><a href="../cbse-class-11-legal-studies-question-paper/">Legal Studies</a><a href="../cbse-class-11-psychology-question-paper/">Psychology</a></div></div></div></div>
+</div>
+<span class="books" aria-hidden="true">📚</span>
+</section>
+<p class="pnote">No board exam for these classes, so no board papers: QuestionPaper writes a new paper from the chapters you pick.</p>
+
+<h2 class="ht reveal">How it works</h2>
+<div class="steps reveal">
+<div class="st"><span class="n">1</span><span class="big">🖱️</span><b>Choose class &amp; subject</b><span>Class 10 or 12, any subject above</span></div>
+<span class="arrow" aria-hidden="true">&rarr;</span>
+<div class="st"><span class="n">2</span><span class="big">⚙️</span><b>Generate a fresh paper</b><span>Full board paper or a shorter test</span></div>
+<span class="arrow" aria-hidden="true">&rarr;</span>
+<div class="st"><span class="n">3</span><span class="big">⬇️</span><b>Download and practise</b><span>Word to edit, or PDF to print</span></div>
+</div>
+
+<h2 class="ht reveal">Frequently Asked Questions</h2>
+<div class="faq"><details><summary>Are these board papers really free?</summary><p>Yes. Practice papers made from real CBSE board questions for Class 10 and 12 are free and don&#x27;t use any AI credits. You only need a free account.</p></details><details><summary>Which years are the questions from?</summary><p>From the CBSE board exams of recent years (most subjects 2023 to 2026, including compartment papers). Each question shows its year on the paper.</p></details><details><summary>Is every paper the same?</summary><p>No. Each paper picks a new mix of board questions in the full CBSE pattern, so you can make as many different practice papers as you need.</p></details><details><summary>Can I download papers in PDF or Word?</summary><p>Yes. Every paper downloads as Word (to edit) or PDF (to print), with your school&#x27;s name and logo at the top.</p></details><details><summary>Can I get a new paper that is not from past papers?</summary><p>Yes. QuestionPaper can also write a fresh AI paper in the board pattern, for any class from 1 to 12. New accounts get 4 free AI credits.</p></details></div>
+
+<div class="cta reveal"><span class="cup" aria-hidden="true">🏆</span><p>Prepare smart. Practise more. Face exams with confidence.</p><a class="btn" href="https://www.questionpaper.app/?from=website">Create a FREE Board Paper &rarr;</a></div>
 </div></main>
 <footer class="site-foot"><div class="wrap">
 <div class="foot-grid">
@@ -130,6 +280,7 @@ Download it as Word or PDF. <span class="free">FREE</span>, no credits used.</p>
 </div>
 <div class="foot-bottom"><span>&copy; 2026 QuestionPaper</span><span>Not affiliated with or endorsed by CBSE or any other board.</span><span>Past board questions are shown for practice.</span></div>
 </div></footer>
+<script>document.documentElement.classList.add('js');</script>
 <script src="../fx.js"></script>
 </body>
 </html>
