@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CBSE Class 7 Hindi Question Paper Generator (2026-27) | QuestionPaper</title>
+<meta name="description" content="Make a CBSE Class 7 Hindi question paper in about a minute: unit tests, term and half-yearly exams, lesson-wise, with answer key, school logo, Word and PDF. NCERT 2026-27 lessons.">
+<link rel="canonical" href="https://questionpaper-app.github.io/cbse-class-7-hindi-question-paper/">
+<meta property="og:title" content="CBSE Class 7 Hindi Question Paper Generator (2026-27) | QuestionPaper">
+<meta property="og:description" content="Make a CBSE Class 7 Hindi question paper in about a minute: unit tests, term and half-yearly exams, lesson-wise, with answer key, school logo, Word and PDF. NCERT 2026-27 lessons.">
+<meta property="og:url" content="https://questionpaper-app.github.io/cbse-class-7-hindi-question-paper/">
+<meta property="og:image" content="https://questionpaper-app.github.io/logo.png">
+<link rel="icon" href="../logo_icon.png">
+<style>
+/* 21 Dec 2026 redesign (owner's pictures): light page, rounded hero, icon cards,
+   pattern boxes, blue banner. Same colours as the home page. */
+:root{--bg:#fff;--fg:#111a3a;--text:#374151;--muted:#6b7280;--line:#e3e8f4;--accent:#1d4ed8;--accent2:#7c5cf0;--soft:#f4f6fe;--card:#fff;--paper:#fff}
+*{box-sizing:border-box}
+img{max-width:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+main{padding:14px 0 10px}
+h1,h2,h3{color:var(--fg)}
+a{color:var(--accent)}
+.muted{color:var(--muted)}
+.crumbs{font-size:14px;color:var(--muted);margin:4px 0 10px}
+.crumbs a{color:var(--muted)}
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:26px;padding:40px 44px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;
+  background:radial-gradient(circle at 88% 15%,#dbe4ff 0,transparent 42%),radial-gradient(circle at 70% 110%,#e6dcff 0,transparent 45%),linear-gradient(135deg,#eef2ff,#f6f4ff 55%,#eef4ff)}
+.chip{display:inline-block;background:#dbe5ff;color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.05em;padding:5px 15px;border-radius:999px;text-transform:uppercase}
+.chip.green{background:#16a34a;color:#fff;font-size:20px;letter-spacing:.06em;border-radius:10px;padding:2px 14px;box-shadow:0 4px 12px rgba(22,163,74,.3)}
+.hero h1{font-size:44px;line-height:1.14;margin:14px 0 14px;letter-spacing:-.6px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:19px;margin:0 0 22px;color:#1f2a4a;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid var(--accent);
+  box-shadow:0 8px 20px -8px rgba(29,78,216,.6)}
+.btn:hover{background:#1e40af;border-color:#1e40af}
+.btn.ghost{background:#fff;color:var(--accent);box-shadow:none}
+.btn.ghost:hover{background:#eef2ff}
+.ticks{margin:18px 0 0;font-size:15px;color:#1f2a4a;display:flex;align-items:center;gap:8px}
+.ticks::before{content:"\2713";flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#22c55e;color:#fff;font-weight:900;font-size:13px}
+.art{position:relative;min-height:320px}
+.art .paper{transform:rotate(3deg);max-height:400px;overflow:hidden;margin:6px 10px 0 18px;font-size:14px;padding:22px 24px;
+  -webkit-mask-image:linear-gradient(#000 76%,transparent);mask-image:linear-gradient(#000 76%,transparent)}
+.art .cap{position:absolute;right:-6px;top:-18px;font-size:64px;transform:rotate(12deg);filter:drop-shadow(0 8px 10px rgba(17,26,58,.25));z-index:2}
+.art .sico{position:absolute;right:4px;bottom:6px;font-size:58px;font-weight:800;color:var(--accent);z-index:2;filter:drop-shadow(0 8px 12px rgba(29,78,216,.25))}
+.mini{position:absolute;width:150px;height:196px;background:#fff;border-radius:12px;box-shadow:0 16px 34px -10px rgba(29,78,216,.35);padding:16px 16px}
+.mini b{display:block;text-align:center;font-weight:800;color:#1f2a4a;letter-spacing:.04em;margin-bottom:10px}
+.mini i{display:block;height:7px;border-radius:4px;background:#dfe5f5;margin:10px 0}
+.mini i:nth-child(odd){width:68%}
+.m1{left:4%;top:70px;transform:rotate(-12deg)}.m2{left:31%;top:34px;z-index:1}.m3{left:58%;top:70px;transform:rotate(12deg)}
+.swirl{position:absolute;font-size:50px;color:var(--accent);font-weight:700;line-height:1}
+.sw1{left:-2%;top:150px}.sw2{left:40%;bottom:-6px}.sw3{left:32%;top:-4px;font-size:40px}
+/* strip */
+.strip{margin:22px 0 8px;background:linear-gradient(90deg,#eef0ff,#f4f0ff);border:1px solid #e2e4fb;border-radius:18px;padding:16px 20px;text-align:center}
+.strip b{display:block;font-size:22px;color:var(--fg);line-height:1.3}
+.strip ul{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 0;padding:0;margin:8px 0 0}
+.strip li{padding:0 22px;color:#1f2a4a}
+.strip li+li{border-left:1px solid #c9cdf0}
+.strip li span{margin-right:8px}
+/* headings */
+.ht{display:flex;align-items:center;gap:16px;font-size:28px;margin:34px 0 14px}
+.ht::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#dfe4fb,transparent)}
+.ht small{font-size:15px;font-weight:500;color:var(--muted)}
+/* icon circles */
+.ico{flex:none;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:25px;font-weight:800;background:var(--tint);color:var(--ink)}
+.t0{--tint:#e0ecff;--ink:#1d4ed8}.t1{--tint:#dcf5e5;--ink:#15803d}.t2{--tint:#ece6ff;--ink:#6d28d9}.t3{--tint:#fff1d6;--ink:#b45309}.t4{--tint:#ffe4ea;--ink:#be123c}
+/* subject cards */
+.subjs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.subjs.five{grid-template-columns:repeat(5,1fr);gap:12px}
+.subj{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;text-decoration:none;color:var(--fg);
+  box-shadow:0 2px 10px rgba(17,26,58,.04);transition:transform .3s,box-shadow .3s,border-color .3s}
+.subj:hover{transform:translateY(-4px);border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
+.subj b{display:block;font-size:18px;font-weight:600;line-height:1.3}
+.subj div span{color:var(--muted);font-size:14.5px}
+.five .subj{gap:12px;padding:12px 12px}
+.five .ico{width:42px;height:42px;font-size:21px}
+.five .subj b{font-size:15.5px}.five .subj div span{font-size:13.5px}
+/* more classes */
+.more{position:relative;margin:30px 0 8px;background:linear-gradient(90deg,#eef0ff,#f4f1ff);border:1px solid #e2e4fb;border-radius:20px;padding:22px 160px 22px 26px}
+.more h2{margin:0 0 12px;font-size:24px}
+.more .books{position:absolute;right:26px;top:50%;transform:translateY(-50%);font-size:80px}
+.mrow{display:grid;grid-template-columns:1fr 1.3fr;gap:24px}
+.mcol{display:flex;gap:14px;align-items:flex-start}
+.mcol+.mcol{border-left:1px solid #cfd3f3;padding-left:24px}
+.pill{flex:none;background:#e3e0ff;color:#3b2fa8;border-radius:18px;padding:6px 12px;text-align:center;font-size:13px;font-weight:600;line-height:1.2}
+.pill b{display:block;font-size:22px}
+.mcol p{margin:0 0 6px;font-weight:600;color:var(--fg)}
+.links{font-size:14px;line-height:1.9}
+.links a{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:1px 11px;margin:0 4px 4px 0;text-decoration:none}
+.links a:hover{border-color:var(--accent)}
+.links em{font-style:normal;font-weight:700;color:var(--fg);margin-right:4px}
+/* steps */
+.steps{display:flex;align-items:stretch;gap:12px}
+.st{flex:1;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.st .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800}
+.st .big{display:block;font-size:38px;line-height:1.3;margin:4px 0}
+.st b{display:block;color:var(--fg);font-size:17px}
+.st span{font-size:14px;color:var(--muted)}
+.arrow{align-self:center;color:var(--accent);font-size:28px;font-weight:700}
+/* faq */
+.faq{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.faq details{border:0;border-radius:0;margin:0;padding:13px 22px}
+.faq details+details{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;font-weight:500;color:var(--fg);display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"\2304";color:var(--muted);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(180deg)}
+.faq details p{margin:8px 0 2px;color:var(--text)}
+/* banner */
+.cta{display:flex;align-items:center;gap:24px;flex-wrap:wrap;background:linear-gradient(100deg,#1d4ed8,#2563eb 55%,#4f46e5);color:#fff;border-radius:22px;padding:22px 30px;margin:40px 0 10px;
+  box-shadow:0 20px 40px -20px rgba(29,78,216,.6)}
+.cta .cup{font-size:46px;padding-right:24px;border-right:1px solid rgba(255,255,255,.35)}
+.cta p{flex:1;font-size:22px;font-weight:700;margin:0;color:#fff;min-width:240px}
+.cta .btn{background:#fff;color:var(--accent);border-color:#fff}
+.cta .btn:hover{background:#e0e7ff}
+.legal{font-size:13px;color:var(--muted);margin:6px 0 0}
+/* chapters */
+.chaps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ghead{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;font-weight:700;color:#3b4a75;font-size:14.5px;
+  border-bottom:1px dashed #d5dbef;padding:10px 2px 4px;margin-top:4px}
+.ghead span:last-child{color:var(--accent);white-space:nowrap}
+.chap{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:11px 13px;background:#fff;font-size:15px;color:var(--fg);line-height:1.35;
+  transition:transform .3s,box-shadow .3s,border-color .3s}
+.chap:hover{transform:translateY(-3px);border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
+.chap .ico{width:40px;height:40px;font-size:15px}
+/* pattern */
+.pattern{display:grid;grid-template-columns:230px 1fr;gap:18px;align-items:center;margin:34px 0 0;background:linear-gradient(90deg,#eef0ff,#f4f1ff);border:1px solid #e2e4fb;border-radius:20px;padding:18px}
+.pattern h2{margin:0;font-size:22px;line-height:1.25}
+.pattern h2 span{display:block;font-size:15px;font-weight:600;color:#3b4a75;margin-top:4px}
+.pattern p{margin:8px 0 0;font-size:14px;color:var(--muted)}
+.secs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.sbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-size:14px;display:flex;flex-direction:column;gap:2px}
+.sbox b{color:var(--fg);font-size:15px}
+.sbox small{color:var(--muted);font-size:13px}
+.sbox em{font-style:normal;margin-top:auto;border-top:1px solid var(--line);padding-top:6px;font-weight:700;color:var(--fg)}
+.pnote{font-size:14px;color:var(--muted);margin:8px 4px 0}
+/* two panels */
+.duo{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;margin:34px 0 0;align-items:start}
+.panel{border:1px solid var(--line);border-radius:20px;padding:0 22px 20px;background:#fff;box-shadow:0 6px 20px -12px rgba(17,26,58,.15)}
+.panel .tab{display:inline-block;background:#e6e9ff;color:#1e2a8a;font-weight:700;font-size:18px;padding:7px 18px;border-radius:0 0 14px 14px;margin:0 0 10px}
+.panel .sample{border:0;border-bottom:1px dashed var(--line);border-radius:0;padding:12px 0;margin:0;background:none;font-family:Georgia,"Times New Roman",serif;font-size:16px;color:#111827}
+.panel .sample:hover{transform:none;box-shadow:none}
+.panel .sample .q{margin:0}
+.panel .sample .mk{color:var(--muted);font-weight:600;font-family:system-ui,sans-serif;font-size:14px}
+.panel .sample .opts{margin:6px 0 0;padding-left:20px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.panel .src{font-size:12.5px;color:var(--muted);font-family:system-ui,sans-serif;margin-top:4px}
+.panel .cap2{font-size:13px;color:var(--muted);margin:12px 0}
+.vs2{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
+.col{background:var(--soft);border-radius:14px;padding:14px;height:100%}
+.col.us{background:#eef4ff;border:1px solid #d6e2ff}
+.col h3{margin:0 0 8px;font-size:15.5px}
+.col.us h3{color:var(--accent);font-size:17px}
+.col ul{list-style:none;margin:0;padding:0;font-size:14px;color:var(--fg)}
+.col li{display:flex;gap:8px;margin:0 0 8px;line-height:1.35}
+.col li::before{content:"\2715";flex:none;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#ef4444;color:#fff;font-size:10px;font-weight:900;margin-top:1px}
+.col.us li::before{content:"\2713";background:#22c55e}
+.vs2 .arrow{font-size:24px}
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kind{background:var(--soft);border-radius:14px;padding:12px 14px}
+.kind b{display:block;color:var(--fg)}.kind span{color:var(--muted);font-size:14px}
+/* the paper picture */
+.paper{background:var(--paper);color:#111827;border:1px solid #d1d5db;border-radius:8px;box-shadow:0 18px 40px -14px rgba(17,26,58,.35);
+  padding:28px 30px;font-family:"Times New Roman",Georgia,serif;font-size:15px;line-height:1.5}
+.paper .school{text-align:center;font-weight:700;font-size:18px;letter-spacing:.5px}
+.paper .exam{text-align:center;font-weight:700;margin:2px 0 10px}
+.paper .meta{display:flex;justify-content:space-between;gap:8px;border-top:1.5px solid #111;border-bottom:1.5px solid #111;padding:4px 0;font-weight:700}
+.paper .sec{text-align:center;font-weight:700;margin:14px 0 2px}
+.paper .secnote{text-align:center;font-style:italic;font-size:13px;margin-bottom:8px}
+.paper .q{margin:8px 0 2px}
+.paper .mk{float:right;font-weight:700}
+.paper .opts{list-style:none;padding-left:22px;margin:0 0 6px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.paper .bar{display:inline-block;height:9px;border-radius:5px;background:#e5e7eb;vertical-align:middle}
+.bfig{display:block;max-width:100%;height:auto;margin:4px 0 8px;background:#fff;border-radius:4px}
+.mail{overflow-wrap:anywhere}
+.hero>*,.duo>*,.pattern>*,.mrow>*,.mcol>div,.chap,.subj>div{min-width:0}
+.chap,.subj b{overflow-wrap:anywhere}
+@media (max-width:980px){
+ .hero{grid-template-columns:minmax(0,1fr);padding:30px 26px}
+ .art{min-height:0}.hero-hub .art{min-height:300px}
+ .subjs,.subjs.five{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .chaps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .duo,.pattern,.mrow{grid-template-columns:minmax(0,1fr)}
+ .mcol+.mcol{border-left:0;padding-left:0}
+ .more{padding-right:26px}.more .books{display:none}
+ .steps{flex-direction:column}.steps .arrow{transform:rotate(90deg)}
+}
+@media (max-width:560px){
+ body{font-size:15.5px}
+ .hero{padding:24px 18px;border-radius:20px}
+ .hero h1{font-size:31px}
+ .hero .lead{font-size:17px}
+ .btn{width:100%;justify-content:center}
+ .subjs,.subjs.five,.chaps,.kinds{grid-template-columns:minmax(0,1fr)}
+ .art .paper{margin:6px 0 0;padding:16px 14px}.paper .opts,.panel .sample .opts{grid-template-columns:1fr}
+ .vs2{grid-template-columns:1fr}.vs2 .arrow{transform:rotate(90deg);text-align:center}
+ .strip li{padding:0 10px}.strip li+li{border-left:0}
+ .cta{padding:20px}.cta .cup{display:none}.cta p{font-size:19px}
+ .ht{font-size:24px}
+ .mini{width:118px;height:160px}
+}
+</style>
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a Class 7 Hindi paper cost?", "acceptedAnswer": {"@type": "Answer", "text": "Every new account gets 4 free AI credits (no card needed), enough for 4 papers. After that, plans start at ₹49."}}, {"@type": "Question", "name": "Does it follow the NCERT 2026-27 syllabus?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The textbook questions come from the lessons you pick in the NCERT Malhar (मल्हार) book."}}, {"@type": "Question", "name": "Do I get an answer key?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can make an answer key for any paper, and also from a photo or PDF of a paper you already have."}}, {"@type": "Question", "name": "Can I add my school's name and logo?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add your school's name and logo once; they appear at the top of every paper. Papers download as Word (to edit) or PDF (to print)."}}, {"@type": "Question", "name": "Can I use my school's own exam pattern?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Save your school's sections and marks once under My exam patterns, and every paper follows it."}}]}</script>
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../logo_icon.png" alt=""><img class="wm" src="../wordmark.svg" alt="QuestionPaper"></a>
+<nav><a href="../index.html">Home</a><a href="../free-cbse-board-papers/">Board papers</a><a href="../pricing.html">Pricing</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="../index.html">Home</a> › CBSE › Class 7 › Hindi</div>
+<section class="hero">
+<div>
+<span class="chip">CBSE Class 7 · Hindi</span>
+<h1>Create a <em>Class 7 Hindi</em> Question Paper in Minutes</h1>
+<p class="lead">Choose any or all 10 lessons from the NCERT Malhar (मल्हार) book and get a unit test, term or half-yearly paper with an answer key and your school's logo.</p>
+<div class="btns">
+<a class="btn" href="https://www.questionpaper.app/?from=website">⚡ Create Hindi Paper &rarr;</a>
+<a class="btn ghost" href="#pattern">📋 See the paper pattern</a>
+</div>
+<p class="ticks">4 free AI credits · No card needed · Word &amp; PDF downloads</p>
+</div>
+<div class="art" role="img" aria-label="Layout of a Class 7 Hindi paper">
+<div class="paper">
+<div class="school">YOUR SCHOOL NAME</div>
+<div class="exam">HALF-YEARLY EXAMINATION 2026-27</div>
+<div class="meta"><span>Class 7 · Hindi</span><span>Time: 3 hours</span><span>Marks: 80</span></div>
+<div class="sec">SECTION – A</div>
+<div class="secnote">Questions 1 to 20 carry 1 mark each.</div>
+<p class="q"><b>1.</b> <span class="bar" style="width:82%"></span></p><p class="q"><b>2.</b> <span class="bar" style="width:64%"></span></p><p class="q"><b>3.</b> <span class="bar" style="width:90%"></span></p><p class="q"><b>4.</b> <span class="bar" style="width:55%"></span></p><p class="q"><b>5.</b> <span class="bar" style="width:74%"></span></p><p class="q"><b>6.</b> <span class="bar" style="width:86%"></span></p><p class="q"><b>7.</b> <span class="bar" style="width:60%"></span></p>
+</div>
+<span class="cap" aria-hidden="true">🎓</span><span class="sico" aria-hidden="true">अ</span>
+</div>
+</section>
+
+<div class="strip reveal"><b>Fresh questions every time, from the lessons you pick.</b><ul><li><span aria-hidden="true">📚</span>10 NCERT lessons</li><li><span aria-hidden="true">📝</span>20 to 80 marks</li><li><span aria-hidden="true">🛡️</span>Answer key included</li></ul></div>
+
+<h2 class="ht reveal">Choose your lessons <small>tick any or all in the app</small></h2>
+<div class="chaps reveal"><div class="ghead"><span>Grammar and Writing (व्याकरण और लेखन)</span><span></span></div><div class="chap"><span class="ico t0">1</span>Add your own topics, such as मुहावरे or पत्र लेखन</div><div class="ghead"><span>Lessons: Malhar (मल्हार)</span><span></span></div><div class="chap"><span class="ico t1">2</span>माँ, कह एक कहानी</div><div class="chap"><span class="ico t2">3</span>तीन बुद्धिमान</div><div class="chap"><span class="ico t3">4</span>फूल और काँटा</div><div class="chap"><span class="ico t4">5</span>पानी रे पानी</div><div class="chap"><span class="ico t0">6</span>नहीं होना बीमार</div><div class="chap"><span class="ico t1">7</span>गिरिधर कविराय की कुंडलिया</div><div class="chap"><span class="ico t2">8</span>वर्षा-बहार</div><div class="chap"><span class="ico t3">9</span>बिरजू महाराज से साक्षात्कार</div><div class="chap"><span class="ico t4">10</span>चिड़िया</div><div class="chap"><span class="ico t0">11</span>मीरा के पद</div></div>
+
+<div class="pattern reveal" id="pattern"><div><h2>Paper Pattern<span>(Class 7 Hindi, 80 marks)</span></h2><p>80 marks · 3 hours · 39 questions in sections A to D</p></div><div class="secs"><div class="sbox"><b>Section A</b><small>20 × 1 mark</small><em>20 marks</em></div><div class="sbox"><b>Section B</b><small>10 × 2 marks</small><em>20 marks</em></div><div class="sbox"><b>Section C</b><small>5 × 4 marks</small><em>20 marks</em></div><div class="sbox"><b>Section D</b><small>4 × 5 marks</small><em>20 marks</em></div></div></div>
+<div class="pattern reveal"><div><h2>Term Exam Pattern<span>(40 marks)</span></h2><p>40 marks · sections A to D</p></div><div class="secs"><div class="sbox"><b>Section A</b><small>10 × 1 mark</small><em>10 marks</em></div><div class="sbox"><b>Section B</b><small>5 × 2 marks</small><em>10 marks</em></div><div class="sbox"><b>Section C</b><small>4 × 3 marks</small><em>12 marks</em></div><div class="sbox"><b>Section D</b><small>2 × 4 marks</small><em>8 marks</em></div></div></div>
+
+<div class="duo">
+<div class="panel reveal"><span class="tab">Papers you can make</span>
+<div class="kinds"><div class="kind"><b>Practice test</b><span>20, 25, 30, 40, 50, 80 marks. MCQ, short, long or mixed.</span></div><div class="kind"><b>Term exam</b><span>40 marks, Sections A to D.</span></div><div class="kind"><b>Half-yearly / annual</b><span>80 marks, Sections A to D.</span></div><div class="kind"><b>Your school's pattern</b><span>Save your own sections and marks once.</span></div></div>
+<p class="cap2">Textbook questions are written new from the lessons you pick. Add grammar or writing topics to any paper.</p>
+<a class="btn ghost" href="https://www.questionpaper.app/?from=website">Make a Class 7 Hindi paper &rarr;</a>
+</div>
+<div class="panel reveal"><span class="tab">Question bank vs <span class="qp">Question<span>Paper</span></span></span>
+<div class="vs2"><div class="col"><h3>Typical question bank</h3><ul><li>The same questions every year</li><li>You pick and arrange questions one by one</li><li>Header typed by hand, often no answer key</li></ul></div><span class="arrow" aria-hidden="true">&rarr;</span><div class="col us"><h3><span class="qp">Question<span>Paper</span></span></h3><ul><li>Fresh questions every time you make a paper</li><li>Sections and marks built for you in about a minute</li><li>Your school logo and an answer key</li></ul></div></div>
+</div>
+</div>
+
+<h2 class="ht reveal">Questions teachers ask</h2>
+<div class="faq"><details><summary>What does a Class 7 Hindi paper cost?</summary><p>Every new account gets 4 free AI credits (no card needed), enough for 4 papers. After that, plans start at ₹49.</p></details><details><summary>Does it follow the NCERT 2026-27 syllabus?</summary><p>Yes. The textbook questions come from the lessons you pick in the NCERT Malhar (मल्हार) book.</p></details><details><summary>Do I get an answer key?</summary><p>Yes. You can make an answer key for any paper, and also from a photo or PDF of a paper you already have.</p></details><details><summary>Can I add my school&#x27;s name and logo?</summary><p>Yes. Add your school&#x27;s name and logo once; they appear at the top of every paper. Papers download as Word (to edit) or PDF (to print).</p></details><details><summary>Can I use my school&#x27;s own exam pattern?</summary><p>Yes. Save your school&#x27;s sections and marks once under My exam patterns, and every paper follows it.</p></details></div>
+
+<div class="cta reveal"><span class="cup" aria-hidden="true">🏆</span><p>Prepare smart. Practise more. Face exams with confidence.</p><a class="btn" href="https://www.questionpaper.app/?from=website">Create Hindi Paper &rarr;</a></div>
+</div></main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a class="fb" href="../index.html"><img src="../logo_icon.png" alt=""><img class="wm" src="../wordmark.svg" alt="QuestionPaper"></a>
+<p>Question papers, worksheets and answer keys for CBSE teachers, Grades 1 to 12.</p>
+<a class="foot-btn" href="https://www.questionpaper.app/?from=website">Open the app &rarr;</a></div>
+<div><h4><span class="qp">Question<span>Paper</span></span></h4><ul><li><a href="../index.html">Home</a></li><li><a href="../pricing.html">Pricing</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+<div><h4>Policies</h4><ul><li><a href="../terms.html">Terms of Service</a></li><li><a href="../privacy.html">Privacy Policy</a></li><li><a href="../refunds.html">Cancellation &amp; Refund Policy</a></li><li><a href="../shipping.html">Shipping &amp; Delivery Policy</a></li></ul></div>
+<div><h4>Get in touch</h4><ul><li><a class="mail" href="mailto:questionpapercbse.app@gmail.com">questionpapercbse.app@<wbr>gmail.com</a></li><li>Chennai, India</li></ul></div>
+</div>
+<div class="foot-bottom"><span>&copy; 2026 <span class="qp">Question<span>Paper</span></span></span><span>Not affiliated with or endorsed by CBSE or any other board.</span></div>
+</div></footer>
+<script>document.documentElement.classList.add('js');</script>
+<script src="../fx.js"></script>
+</body>
+</html>
