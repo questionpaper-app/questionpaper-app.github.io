@@ -113,6 +113,17 @@ h2::after{content:"";display:block;width:90px;height:5px;border-radius:3px;backg
  box-shadow:0 26px 44px -16px rgba(29,78,216,.42),0 4px 12px rgba(17,26,58,.08)}
 @media (max-width:900px){.paper:hover{transform:translateY(-6px)}}
 @media (hover:none){.shot img:hover,.paper:hover{transform:none}}
+/* scroll fade (fx.js) keeps the paper's tilt; same hover lift on the two tool boxes */
+.paper.fx{transform:rotate(-1.2deg) translateY(var(--fy,0px)) scale(var(--fs,1))}
+.paper.fx:hover{transform:rotate(-1.2deg) translateY(calc(var(--fy,0px) - 6px)) scale(var(--fs,1))}
+.duo>div{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease}
+.duo>div:hover{transform:translateY(calc(var(--fy,0px) - 6px)) scale(var(--fs,1));border-color:#a5b4fc;
+ box-shadow:0 26px 44px -16px rgba(29,78,216,.42),0 4px 12px rgba(17,26,58,.08),inset 0 1px 0 rgba(255,255,255,.75),inset 0 -3px 0 rgba(124,92,240,.28)}
+@media (max-width:900px){
+ .paper.fx{transform:translateY(var(--fy,0px)) scale(var(--fs,1))}
+ .paper.fx:hover{transform:translateY(calc(var(--fy,0px) - 6px)) scale(var(--fs,1))}
+}
+@media (hover:none){.paper.fx:hover{transform:translateY(var(--fy,0px)) scale(var(--fs,1))}}
 /* NEW: free credits */
 .credits{background:var(--soft);border-radius:16px;padding:24px 26px}
 .credits table{width:100%;border-collapse:collapse;font-size:16px;background:#fff;border-radius:10px;overflow:hidden}
@@ -178,12 +189,12 @@ past CBSE board questions</strong>.</p>
 <h2>Two tools in one app</h2>
 <p class="sub"><span class="qp">Question<span>Paper</span></span> gives CBSE teachers both, in one app.</p>
 <div class="duo">
-<div class="ai"><span class="tag p">AI PAPER MAKER</span><h3>Fresh papers for any chapter</h3>
+<div class="ai reveal"><span class="tag p">AI PAPER MAKER</span><h3>Fresh papers for any chapter</h3>
 <ul><li>CBSE Grades 1&ndash;12, NCERT chapters you choose</li>
 <li>Unit tests, term exams, board-pattern mock tests</li>
 <li>MCQs, case-based and assertion&ndash;reason questions</li>
 <li>Answer key with every paper</li></ul></div>
-<div class="pyq"><span class="tag g">FREE &middot; ALWAYS</span><h3>Real CBSE board-paper practice</h3>
+<div class="pyq reveal"><span class="tag g">FREE &middot; ALWAYS</span><h3>Real CBSE board-paper practice</h3>
 <ul><li>10,000+ questions from past CBSE board papers</li>
 <li>Class 10 and 12, 16 subjects</li>
 <li>Each click shuffles a new full paper, with the board year shown</li>
@@ -195,9 +206,9 @@ past CBSE board questions</strong>.</p>
 <h2>See the app</h2>
 <p class="sub">Real screens from <span class="qp">Question<span>Paper</span></span>. No software to install: it works in the browser on phone or computer.</p>
 <div class="shots">
-<figure class="shot"><img src="img/app/app_choose.png" alt="QuestionPaper app: choosing grade, subject and syllabus topics" loading="lazy"><figcaption><b>1. Choose</b> class, subject and the chapters you have taught.</figcaption></figure>
-<figure class="shot"><img src="img/app/app_check.png" alt="QuestionPaper app: checking exam type, marks and difficulty before the paper is made" loading="lazy"><figcaption><b>2. Set</b> the exam type, total marks and difficulty, then check and generate.</figcaption></figure>
-<figure class="shot"><img src="img/app/app_board.png" alt="QuestionPaper app: free shuffled CBSE board papers option" loading="lazy"><figcaption><b>Or go free:</b> shuffled CBSE board papers, never uses credits.</figcaption></figure>
+<figure class="shot reveal"><img src="img/app/app_choose.png" alt="QuestionPaper app: choosing grade, subject and syllabus topics" loading="lazy"><figcaption><b>1. Choose</b> class, subject and the chapters you have taught.</figcaption></figure>
+<figure class="shot reveal"><img src="img/app/app_check.png" alt="QuestionPaper app: checking exam type, marks and difficulty before the paper is made" loading="lazy"><figcaption><b>2. Set</b> the exam type, total marks and difficulty, then check and generate.</figcaption></figure>
+<figure class="shot reveal"><img src="img/app/app_board.png" alt="QuestionPaper app: free shuffled CBSE board papers option" loading="lazy"><figcaption><b>Or go free:</b> shuffled CBSE board papers, never uses credits.</figcaption></figure>
 </div>
 </section>
 
@@ -205,16 +216,16 @@ past CBSE board questions</strong>.</p>
 <h2>A real paper from the app</h2>
 <p class="sub">Not a mock-up: this is page 1 of a free Class 10 Science practice paper, exactly as the app makes it.</p>
 <div class="sample-row">
-<img class="paper" src="img/samples/board_sci_p1.png" alt="Page 1 of a Class 10 Science practice paper made by QuestionPaper from real CBSE board questions">
+<img class="paper reveal" src="img/samples/board_sci_p1.png" alt="Page 1 of a Class 10 Science practice paper made by QuestionPaper from real CBSE board questions">
 <div>
-<h3>Class 10 Science &middot; 80 marks &middot; 39 questions</h3>
-<ul>
+<h3 class="reveal">Class 10 Science &middot; 80 marks &middot; 39 questions</h3>
+<ul class="reveal">
 <li>Every question is a real CBSE board question (2023&ndash;2026), with its year shown</li>
 <li>Sections, marks and internal choice as in the board paper</li>
 <li>Opens in Word, so you can edit it before printing</li>
 <li>Add your school's name and logo at the top</li>
 </ul>
-<a class="btn ghost" href="img/samples/cbse-class-10-science-free-board-practice-paper.pdf" target="_blank">See the full paper (PDF)</a>
+<a class="btn ghost reveal" href="img/samples/cbse-class-10-science-free-board-practice-paper.pdf" target="_blank">See the full paper (PDF)</a>
 </div>
 </div>
 </section>
@@ -222,7 +233,7 @@ past CBSE board questions</strong>.</p>
 <section id="free">
 <h2>What is free?</h2>
 <p class="sub">No trial clock and no card. Here is exactly what you get.</p>
-<div class="credits">
+<div class="credits reveal">
 <table>
 <tr><td>4 free AI credits</td><td>Every new account. They don't run out with time.</td></tr>
 <tr><td>1 credit = 1 AI generation</td><td>A question paper, an answer key, an MCQ set, a worksheet or a topic explanation. A Hard paper for Class 10&ndash;12 of 60 marks or more uses 2.</td></tr>
