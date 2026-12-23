@@ -72,7 +72,7 @@ a{color:var(--accent)}
 .subjs.five{grid-template-columns:repeat(5,1fr);gap:12px}
 .subj{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;text-decoration:none;color:var(--fg);
   box-shadow:0 2px 10px rgba(17,26,58,.04);transition:transform .3s,box-shadow .3s,border-color .3s}
-.subj:hover{transform:translateY(-4px);border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
+.subj:hover{transform:translateY(calc(var(--fy,0px) - 4px)) scale(var(--fs,1));border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
 .subj b{display:block;font-size:18px;font-weight:600;line-height:1.3}
 .subj div span{color:var(--muted);font-size:14.5px}
 .five .subj{gap:12px;padding:12px 12px}
@@ -124,7 +124,7 @@ a{color:var(--accent)}
 .ghead span:last-child{color:var(--accent);white-space:nowrap}
 .chap{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:11px 13px;background:#fff;font-size:15px;color:var(--fg);line-height:1.35;
   transition:transform .3s,box-shadow .3s,border-color .3s}
-.chap:hover{transform:translateY(-3px);border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
+.chap:hover{transform:translateY(calc(var(--fy,0px) - 3px)) scale(var(--fs,1));border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
 .chap .ico{width:40px;height:40px;font-size:15px}
 /* pattern */
 .pattern{display:grid;grid-template-columns:230px 1fr;gap:18px;align-items:center;margin:34px 0 0;background:linear-gradient(90deg,#eef0ff,#f4f1ff);border:1px solid #e2e4fb;border-radius:20px;padding:18px}
@@ -185,7 +185,7 @@ a{color:var(--accent)}
  .duo,.pattern,.mrow{grid-template-columns:minmax(0,1fr)}
  .mcol+.mcol{border-left:0;padding-left:0}
  .more{padding-right:26px}.more .books{display:none}
- .steps{flex-direction:column}.steps .arrow{transform:rotate(90deg)}
+ .steps{flex-direction:column}.steps .arrow{transform:translateY(var(--fy,0px)) rotate(90deg)}
 }
 @media (max-width:560px){
  body{font-size:15.5px}
@@ -215,7 +215,7 @@ a{color:var(--accent)}
 <div class="crumbs"><a href="../index.html">Home</a> › <a href="../free-cbse-board-papers/">CBSE</a> › Class 12 › Accountancy</div>
 <section class="hero">
 <div>
-<span class="chip">CBSE Class 12 · Accountancy</span>
+<span class="chip reveal">CBSE Class 12 · Accountancy</span>
 <h1>Create a <em>Class 12 Accountancy</em> Question Paper in Minutes</h1>
 <p class="lead">Choose any or all 12 chapters and get a paper in the CBSE 2026-27 board pattern, with an answer key and your school's name and logo.</p>
 <div class="btns">
@@ -224,7 +224,7 @@ a{color:var(--accent)}
 </div>
 <p class="ticks">4 free AI credits · No card needed · Word &amp; PDF downloads</p>
 </div>
-<div class="art" role="img" aria-label="First page of a Class 12 Accountancy paper">
+<div class="art reveal" role="img" aria-label="First page of a Class 12 Accountancy paper">
 <div class="paper">
 <div class="school">YOUR SCHOOL NAME</div>
 <div class="exam">PRE-BOARD EXAMINATION 2026-27</div>
@@ -240,7 +240,7 @@ a{color:var(--accent)}
 <div class="strip reveal"><b>Same trusted CBSE questions. A different shuffled paper every time.</b><ul><li><span aria-hidden="true">🗂️</span>798 real board questions (2023–2026)</li><li><span aria-hidden="true">🔀</span>Fresh combinations</li><li><span aria-hidden="true">🛡️</span>Answer key included</li></ul></div>
 
 <h2 class="ht reveal">Choose your chapters <small>tick any or all in the app</small></h2>
-<div class="chaps reveal"><div class="ghead"><span>Accounting for Partnership Firms</span><span>36 marks</span></div><div class="chap"><span class="ico t0">1</span>Fundamentals of Partnership (deed, capital accounts, P&amp;L Appropriation)</div><div class="chap"><span class="ico t1">2</span>Goodwill: Nature and Valuation</div><div class="chap"><span class="ico t2">3</span>Change in Profit Sharing Ratio</div><div class="chap"><span class="ico t3">4</span>Admission of a Partner</div><div class="chap"><span class="ico t4">5</span>Retirement and Death of a Partner</div><div class="chap"><span class="ico t0">6</span>Dissolution of a Partnership Firm</div><div class="ghead"><span>Accounting for Companies</span><span>24 marks</span></div><div class="chap"><span class="ico t1">7</span>Accounting for Share Capital</div><div class="chap"><span class="ico t2">8</span>Issue of Debentures</div><div class="ghead"><span>Analysis of Financial Statements</span><span>12 marks</span></div><div class="chap"><span class="ico t3">9</span>Financial Statements of a Company</div><div class="chap"><span class="ico t4">10</span>Analysis of Financial Statements</div><div class="chap"><span class="ico t0">11</span>Accounting Ratios</div><div class="ghead"><span>Cash Flow Statement</span><span>8 marks</span></div><div class="chap"><span class="ico t1">12</span>Cash Flow Statement</div></div>
+<div class="chaps"><div class="ghead reveal"><span>Accounting for Partnership Firms</span><span>36 marks</span></div><div class="chap reveal"><span class="ico t0">1</span>Fundamentals of Partnership (deed, capital accounts, P&amp;L Appropriation)</div><div class="chap reveal"><span class="ico t1">2</span>Goodwill: Nature and Valuation</div><div class="chap reveal"><span class="ico t2">3</span>Change in Profit Sharing Ratio</div><div class="chap reveal"><span class="ico t3">4</span>Admission of a Partner</div><div class="chap reveal"><span class="ico t4">5</span>Retirement and Death of a Partner</div><div class="chap reveal"><span class="ico t0">6</span>Dissolution of a Partnership Firm</div><div class="ghead reveal"><span>Accounting for Companies</span><span>24 marks</span></div><div class="chap reveal"><span class="ico t1">7</span>Accounting for Share Capital</div><div class="chap reveal"><span class="ico t2">8</span>Issue of Debentures</div><div class="ghead reveal"><span>Analysis of Financial Statements</span><span>12 marks</span></div><div class="chap reveal"><span class="ico t3">9</span>Financial Statements of a Company</div><div class="chap reveal"><span class="ico t4">10</span>Analysis of Financial Statements</div><div class="chap reveal"><span class="ico t0">11</span>Accounting Ratios</div><div class="ghead reveal"><span>Cash Flow Statement</span><span>8 marks</span></div><div class="chap reveal"><span class="ico t1">12</span>Cash Flow Statement</div></div>
 
 <div class="pattern reveal" id="pattern"><div><h2>CBSE Paper Pattern<span>(Class 12 Accountancy, 2026-27)</span></h2><p>80 marks · 3 hours · 34 questions in 2 parts</p></div><div class="secs"><div class="sbox"><b>Part A</b><span>Partnership and companies: objective / MCQ</span><small>16 × 1 mark</small><em>16 marks</em></div><div class="sbox"><b>Part A</b><span>Short answer</span><small>4 × 3 marks</small><em>12 marks</em></div><div class="sbox"><b>Part A</b><span>Short answer</span><small>2 × 4 marks</small><em>8 marks</em></div><div class="sbox"><b>Part A</b><span>Long answer</span><small>4 × 6 marks</small><em>24 marks</em></div><div class="sbox"><b>Part B</b><span>Analysis of financial statements: objective / MCQ</span><small>4 × 1 mark</small><em>4 marks</em></div><div class="sbox"><b>Part B</b><span>Short answer</span><small>2 × 3 marks</small><em>6 marks</em></div><div class="sbox"><b>Part B</b><span>Short answer</span><small>1 × 4 marks</small><em>4 marks</em></div><div class="sbox"><b>Part B</b><span>Long answer (cash flow statement)</span><small>1 × 6 marks</small><em>6 marks</em></div></div></div><p class="pnote">You can also make shorter tests of 20, 25, 30, 40 or 50 marks.</p>
 

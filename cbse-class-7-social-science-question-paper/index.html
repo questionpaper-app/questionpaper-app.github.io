@@ -72,7 +72,7 @@ a{color:var(--accent)}
 .subjs.five{grid-template-columns:repeat(5,1fr);gap:12px}
 .subj{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;text-decoration:none;color:var(--fg);
   box-shadow:0 2px 10px rgba(17,26,58,.04);transition:transform .3s,box-shadow .3s,border-color .3s}
-.subj:hover{transform:translateY(-4px);border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
+.subj:hover{transform:translateY(calc(var(--fy,0px) - 4px)) scale(var(--fs,1));border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
 .subj b{display:block;font-size:18px;font-weight:600;line-height:1.3}
 .subj div span{color:var(--muted);font-size:14.5px}
 .five .subj{gap:12px;padding:12px 12px}
@@ -124,7 +124,7 @@ a{color:var(--accent)}
 .ghead span:last-child{color:var(--accent);white-space:nowrap}
 .chap{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:11px 13px;background:#fff;font-size:15px;color:var(--fg);line-height:1.35;
   transition:transform .3s,box-shadow .3s,border-color .3s}
-.chap:hover{transform:translateY(-3px);border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
+.chap:hover{transform:translateY(calc(var(--fy,0px) - 3px)) scale(var(--fs,1));border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
 .chap .ico{width:40px;height:40px;font-size:15px}
 /* pattern */
 .pattern{display:grid;grid-template-columns:230px 1fr;gap:18px;align-items:center;margin:34px 0 0;background:linear-gradient(90deg,#eef0ff,#f4f1ff);border:1px solid #e2e4fb;border-radius:20px;padding:18px}
@@ -185,7 +185,7 @@ a{color:var(--accent)}
  .duo,.pattern,.mrow{grid-template-columns:minmax(0,1fr)}
  .mcol+.mcol{border-left:0;padding-left:0}
  .more{padding-right:26px}.more .books{display:none}
- .steps{flex-direction:column}.steps .arrow{transform:rotate(90deg)}
+ .steps{flex-direction:column}.steps .arrow{transform:translateY(var(--fy,0px)) rotate(90deg)}
 }
 @media (max-width:560px){
  body{font-size:15.5px}
@@ -215,7 +215,7 @@ a{color:var(--accent)}
 <div class="crumbs"><a href="../index.html">Home</a> › CBSE › Class 7 › Social Science</div>
 <section class="hero">
 <div>
-<span class="chip">CBSE Class 7 · Social Science</span>
+<span class="chip reveal">CBSE Class 7 · Social Science</span>
 <h1>Create a <em>Class 7 Social Science</em> Question Paper in Minutes</h1>
 <p class="lead">Choose any or all 20 chapters from the NCERT Class 7 Social Science book Exploring Society: India and Beyond and get a unit test, term or half-yearly paper with an answer key and your school's logo.</p>
 <div class="btns">
@@ -224,7 +224,7 @@ a{color:var(--accent)}
 </div>
 <p class="ticks">4 free AI credits · No card needed · Word &amp; PDF downloads</p>
 </div>
-<div class="art" role="img" aria-label="Layout of a Class 7 Social Science paper">
+<div class="art reveal" role="img" aria-label="Layout of a Class 7 Social Science paper">
 <div class="paper">
 <div class="school">YOUR SCHOOL NAME</div>
 <div class="exam">HALF-YEARLY EXAMINATION 2026-27</div>
@@ -240,7 +240,7 @@ a{color:var(--accent)}
 <div class="strip reveal"><b>Fresh questions every time, only from the chapters you pick.</b><ul><li><span aria-hidden="true">📚</span>20 NCERT chapters</li><li><span aria-hidden="true">📝</span>20 to 80 marks</li><li><span aria-hidden="true">🛡️</span>Answer key included</li></ul></div>
 
 <h2 class="ht reveal">Choose your chapters <small>tick any or all in the app</small></h2>
-<div class="chaps reveal"><div class="ghead"><span>Part 1</span><span></span></div><div class="chap"><span class="ico t0">1</span>Geographical Diversity of India</div><div class="chap"><span class="ico t1">2</span>Understanding the Weather</div><div class="chap"><span class="ico t2">3</span>Climates of India</div><div class="chap"><span class="ico t3">4</span>New Beginnings: Cities and States</div><div class="chap"><span class="ico t4">5</span>The Rise of Empires</div><div class="chap"><span class="ico t0">6</span>The Age of Reorganisation</div><div class="chap"><span class="ico t1">7</span>The Gupta Era: An Age of Tireless Creativity</div><div class="chap"><span class="ico t2">8</span>How the Land Becomes Sacred</div><div class="chap"><span class="ico t3">9</span>From the Rulers to the Ruled: Types of Government</div><div class="chap"><span class="ico t4">10</span>The Constitution of India — An Introduction</div><div class="chap"><span class="ico t0">11</span>From Barter to Money</div><div class="chap"><span class="ico t1">12</span>Understanding Markets</div><div class="ghead"><span>Part 2</span><span></span></div><div class="chap"><span class="ico t2">13</span>The Story of Indian Farming</div><div class="chap"><span class="ico t3">14</span>India and Her Neighbours</div><div class="chap"><span class="ico t4">15</span>Empires and Kingdoms: 6th to 10th Centuries</div><div class="chap"><span class="ico t0">16</span>Turning Tides: 11th and 12th Centuries</div><div class="chap"><span class="ico t1">17</span>India, a Home to Many</div><div class="chap"><span class="ico t2">18</span>The State, the Government, and You</div><div class="chap"><span class="ico t3">19</span>Infrastructure: Engine of India&#x27;s Development</div><div class="chap"><span class="ico t4">20</span>Banks and the Magic of Finance</div></div>
+<div class="chaps"><div class="ghead reveal"><span>Part 1</span><span></span></div><div class="chap reveal"><span class="ico t0">1</span>Geographical Diversity of India</div><div class="chap reveal"><span class="ico t1">2</span>Understanding the Weather</div><div class="chap reveal"><span class="ico t2">3</span>Climates of India</div><div class="chap reveal"><span class="ico t3">4</span>New Beginnings: Cities and States</div><div class="chap reveal"><span class="ico t4">5</span>The Rise of Empires</div><div class="chap reveal"><span class="ico t0">6</span>The Age of Reorganisation</div><div class="chap reveal"><span class="ico t1">7</span>The Gupta Era: An Age of Tireless Creativity</div><div class="chap reveal"><span class="ico t2">8</span>How the Land Becomes Sacred</div><div class="chap reveal"><span class="ico t3">9</span>From the Rulers to the Ruled: Types of Government</div><div class="chap reveal"><span class="ico t4">10</span>The Constitution of India — An Introduction</div><div class="chap reveal"><span class="ico t0">11</span>From Barter to Money</div><div class="chap reveal"><span class="ico t1">12</span>Understanding Markets</div><div class="ghead reveal"><span>Part 2</span><span></span></div><div class="chap reveal"><span class="ico t2">13</span>The Story of Indian Farming</div><div class="chap reveal"><span class="ico t3">14</span>India and Her Neighbours</div><div class="chap reveal"><span class="ico t4">15</span>Empires and Kingdoms: 6th to 10th Centuries</div><div class="chap reveal"><span class="ico t0">16</span>Turning Tides: 11th and 12th Centuries</div><div class="chap reveal"><span class="ico t1">17</span>India, a Home to Many</div><div class="chap reveal"><span class="ico t2">18</span>The State, the Government, and You</div><div class="chap reveal"><span class="ico t3">19</span>Infrastructure: Engine of India&#x27;s Development</div><div class="chap reveal"><span class="ico t4">20</span>Banks and the Magic of Finance</div></div>
 
 <div class="pattern reveal" id="pattern"><div><h2>Paper Pattern<span>(Class 7 Social Science, 80 marks)</span></h2><p>80 marks · 3 hours · 39 questions in sections A to D</p></div><div class="secs"><div class="sbox"><b>Section A</b><small>20 × 1 mark</small><em>20 marks</em></div><div class="sbox"><b>Section B</b><small>10 × 2 marks</small><em>20 marks</em></div><div class="sbox"><b>Section C</b><small>5 × 4 marks</small><em>20 marks</em></div><div class="sbox"><b>Section D</b><small>4 × 5 marks</small><em>20 marks</em></div></div></div>
 <div class="pattern reveal"><div><h2>Term Exam Pattern<span>(40 marks)</span></h2><p>40 marks · sections A to D</p></div><div class="secs"><div class="sbox"><b>Section A</b><small>10 × 1 mark</small><em>10 marks</em></div><div class="sbox"><b>Section B</b><small>5 × 2 marks</small><em>10 marks</em></div><div class="sbox"><b>Section C</b><small>4 × 3 marks</small><em>12 marks</em></div><div class="sbox"><b>Section D</b><small>2 × 4 marks</small><em>8 marks</em></div></div></div>

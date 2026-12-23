@@ -72,7 +72,7 @@ a{color:var(--accent)}
 .subjs.five{grid-template-columns:repeat(5,1fr);gap:12px}
 .subj{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;text-decoration:none;color:var(--fg);
   box-shadow:0 2px 10px rgba(17,26,58,.04);transition:transform .3s,box-shadow .3s,border-color .3s}
-.subj:hover{transform:translateY(-4px);border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
+.subj:hover{transform:translateY(calc(var(--fy,0px) - 4px)) scale(var(--fs,1));border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
 .subj b{display:block;font-size:18px;font-weight:600;line-height:1.3}
 .subj div span{color:var(--muted);font-size:14.5px}
 .five .subj{gap:12px;padding:12px 12px}
@@ -124,7 +124,7 @@ a{color:var(--accent)}
 .ghead span:last-child{color:var(--accent);white-space:nowrap}
 .chap{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:11px 13px;background:#fff;font-size:15px;color:var(--fg);line-height:1.35;
   transition:transform .3s,box-shadow .3s,border-color .3s}
-.chap:hover{transform:translateY(-3px);border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
+.chap:hover{transform:translateY(calc(var(--fy,0px) - 3px)) scale(var(--fs,1));border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
 .chap .ico{width:40px;height:40px;font-size:15px}
 /* pattern */
 .pattern{display:grid;grid-template-columns:230px 1fr;gap:18px;align-items:center;margin:34px 0 0;background:linear-gradient(90deg,#eef0ff,#f4f1ff);border:1px solid #e2e4fb;border-radius:20px;padding:18px}
@@ -185,7 +185,7 @@ a{color:var(--accent)}
  .duo,.pattern,.mrow{grid-template-columns:minmax(0,1fr)}
  .mcol+.mcol{border-left:0;padding-left:0}
  .more{padding-right:26px}.more .books{display:none}
- .steps{flex-direction:column}.steps .arrow{transform:rotate(90deg)}
+ .steps{flex-direction:column}.steps .arrow{transform:translateY(var(--fy,0px)) rotate(90deg)}
 }
 @media (max-width:560px){
  body{font-size:15.5px}
@@ -214,7 +214,7 @@ a{color:var(--accent)}
 
 <section class="hero hero-hub">
 <div>
-<span class="chip green">FREE</span>
+<span class="chip green reveal">FREE</span>
 <h1>11,254 Real <em>CBSE</em> Board Questions. A New Practice Paper Every Time.</h1>
 <p class="lead">Free CBSE board papers for Class 10 and 12: past board questions are shuffled into fresh
 CBSE-pattern practice papers, with your school's name and logo. No credits used.</p>
@@ -223,7 +223,7 @@ CBSE-pattern practice papers, with your school's name and logo. No credits used.
 <a class="btn ghost" href="#subjects">▦ Explore Subjects</a>
 </div>
 </div>
-<div class="art" aria-hidden="true">
+<div class="art reveal" aria-hidden="true">
 <div class="mini m1"><b>CBSE</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mini m2"><b>CBSE</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mini m3"><b>CBSE</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <span class="cap">🎓</span><span class="swirl sw1">↻</span><span class="swirl sw2">⟲</span>
 </div>
@@ -232,7 +232,7 @@ CBSE-pattern practice papers, with your school's name and logo. No credits used.
 <div class="strip reveal"><b>Same trusted CBSE questions. Different combinations. Every time.</b><ul><li><span aria-hidden="true">🗂️</span>Real past-board questions</li><li><span aria-hidden="true">🔀</span>Fresh shuffled papers</li><li><span aria-hidden="true">🛡️</span>Build exam confidence</li></ul></div>
 
 <div id="subjects"></div>
-<h2 class="ht reveal">Class 10</h2><div class="subjs reveal"><a class="subj" href="../cbse-class-10-science-question-paper/"><span class="ico t0" aria-hidden="true">🧪</span><div><b>Science</b><span>1,225 questions · 2023–2026</span></div></a><a class="subj" href="../cbse-class-10-maths-question-paper/"><span class="ico t1" aria-hidden="true">🧮</span><div><b>Maths</b><span>769 questions · 2023–2026</span></div></a><a class="subj" href="../cbse-class-10-social-science-question-paper/"><span class="ico t0" aria-hidden="true">🌍</span><div><b>Social Science</b><span>1,259 questions · 2022–2026</span></div></a><a class="subj" href="../cbse-class-10-english-question-paper/"><span class="ico t3" aria-hidden="true">📖</span><div><b>English</b><span>471 questions · 2022–2026</span></div></a><a class="subj" href="../cbse-class-10-tamil-question-paper/"><span class="ico t0" aria-hidden="true">த</span><div><b>Tamil</b><span>280 questions · 2024–2026</span></div></a><a class="subj" href="../cbse-class-10-hindi-question-paper/"><span class="ico t1" aria-hidden="true">अ</span><div><b>Hindi</b><span>464 questions · 2024–2026</span></div></a></div><h2 class="ht reveal">Class 12</h2><div class="subjs five reveal"><a class="subj" href="../cbse-class-12-physics-question-paper/"><span class="ico t2" aria-hidden="true">⚛️</span><div><b>Physics</b><span>832 questions</span></div></a><a class="subj" href="../cbse-class-12-chemistry-question-paper/"><span class="ico t0" aria-hidden="true">⚗️</span><div><b>Chemistry</b><span>1,038 questions</span></div></a><a class="subj" href="../cbse-class-12-biology-question-paper/"><span class="ico t1" aria-hidden="true">🌿</span><div><b>Biology</b><span>964 questions</span></div></a><a class="subj" href="../cbse-class-12-maths-question-paper/"><span class="ico t1" aria-hidden="true">🧮</span><div><b>Maths</b><span>729 questions</span></div></a><a class="subj" href="../cbse-class-12-applied-maths-question-paper/"><span class="ico t0" aria-hidden="true">📐</span><div><b>Applied Maths</b><span>216 questions</span></div></a><a class="subj" href="../cbse-class-12-computer-science-question-paper/"><span class="ico t0" aria-hidden="true">💻</span><div><b>Computer Science</b><span>181 questions</span></div></a><a class="subj" href="../cbse-class-12-accountancy-question-paper/"><span class="ico t3" aria-hidden="true">📊</span><div><b>Accountancy</b><span>798 questions</span></div></a><a class="subj" href="../cbse-class-12-business-studies-question-paper/"><span class="ico t4" aria-hidden="true">💼</span><div><b>Business Studies</b><span>692 questions</span></div></a><a class="subj" href="../cbse-class-12-economics-question-paper/"><span class="ico t3" aria-hidden="true">₹</span><div><b>Economics</b><span>751 questions</span></div></a><a class="subj" href="../cbse-class-12-english-question-paper/"><span class="ico t3" aria-hidden="true">📖</span><div><b>English</b><span>585 questions</span></div></a></div>
+<h2 class="ht reveal">Class 10</h2><div class="subjs"><a class="subj reveal" href="../cbse-class-10-science-question-paper/"><span class="ico t0" aria-hidden="true">🧪</span><div><b>Science</b><span>1,225 questions · 2023–2026</span></div></a><a class="subj reveal" href="../cbse-class-10-maths-question-paper/"><span class="ico t1" aria-hidden="true">🧮</span><div><b>Maths</b><span>769 questions · 2023–2026</span></div></a><a class="subj reveal" href="../cbse-class-10-social-science-question-paper/"><span class="ico t0" aria-hidden="true">🌍</span><div><b>Social Science</b><span>1,259 questions · 2022–2026</span></div></a><a class="subj reveal" href="../cbse-class-10-english-question-paper/"><span class="ico t3" aria-hidden="true">📖</span><div><b>English</b><span>471 questions · 2022–2026</span></div></a><a class="subj reveal" href="../cbse-class-10-tamil-question-paper/"><span class="ico t0" aria-hidden="true">த</span><div><b>Tamil</b><span>280 questions · 2024–2026</span></div></a><a class="subj reveal" href="../cbse-class-10-hindi-question-paper/"><span class="ico t1" aria-hidden="true">अ</span><div><b>Hindi</b><span>464 questions · 2024–2026</span></div></a></div><h2 class="ht reveal">Class 12</h2><div class="subjs five"><a class="subj reveal" href="../cbse-class-12-physics-question-paper/"><span class="ico t2" aria-hidden="true">⚛️</span><div><b>Physics</b><span>832 questions</span></div></a><a class="subj reveal" href="../cbse-class-12-chemistry-question-paper/"><span class="ico t0" aria-hidden="true">⚗️</span><div><b>Chemistry</b><span>1,038 questions</span></div></a><a class="subj reveal" href="../cbse-class-12-biology-question-paper/"><span class="ico t1" aria-hidden="true">🌿</span><div><b>Biology</b><span>964 questions</span></div></a><a class="subj reveal" href="../cbse-class-12-maths-question-paper/"><span class="ico t1" aria-hidden="true">🧮</span><div><b>Maths</b><span>729 questions</span></div></a><a class="subj reveal" href="../cbse-class-12-applied-maths-question-paper/"><span class="ico t0" aria-hidden="true">📐</span><div><b>Applied Maths</b><span>216 questions</span></div></a><a class="subj reveal" href="../cbse-class-12-computer-science-question-paper/"><span class="ico t0" aria-hidden="true">💻</span><div><b>Computer Science</b><span>181 questions</span></div></a><a class="subj reveal" href="../cbse-class-12-accountancy-question-paper/"><span class="ico t3" aria-hidden="true">📊</span><div><b>Accountancy</b><span>798 questions</span></div></a><a class="subj reveal" href="../cbse-class-12-business-studies-question-paper/"><span class="ico t4" aria-hidden="true">💼</span><div><b>Business Studies</b><span>692 questions</span></div></a><a class="subj reveal" href="../cbse-class-12-economics-question-paper/"><span class="ico t3" aria-hidden="true">₹</span><div><b>Economics</b><span>751 questions</span></div></a><a class="subj reveal" href="../cbse-class-12-english-question-paper/"><span class="ico t3" aria-hidden="true">📖</span><div><b>English</b><span>585 questions</span></div></a></div>
 
 <section class="more reveal">
 <h2>More classes, more practice</h2>
@@ -247,12 +247,12 @@ CBSE-pattern practice papers, with your school's name and logo. No credits used.
 <p class="pnote">No board exam for these classes, so no board papers: <span class="qp">Question<span>Paper</span></span> writes a new paper from the chapters you pick.</p>
 
 <h2 class="ht reveal">How it works</h2>
-<div class="steps reveal">
-<div class="st"><span class="n">1</span><span class="big">🖱️</span><b>Choose class &amp; subject</b><span>Class 10 or 12, any subject above</span></div>
-<span class="arrow" aria-hidden="true">&rarr;</span>
-<div class="st"><span class="n">2</span><span class="big">⚙️</span><b>Generate a fresh paper</b><span>Full board paper or a shorter test</span></div>
-<span class="arrow" aria-hidden="true">&rarr;</span>
-<div class="st"><span class="n">3</span><span class="big">⬇️</span><b>Download and practise</b><span>Word to edit, or PDF to print</span></div>
+<div class="steps">
+<div class="st reveal"><span class="n">1</span><span class="big">🖱️</span><b>Choose class &amp; subject</b><span>Class 10 or 12, any subject above</span></div>
+<span class="arrow reveal" aria-hidden="true">&rarr;</span>
+<div class="st reveal"><span class="n">2</span><span class="big">⚙️</span><b>Generate a fresh paper</b><span>Full board paper or a shorter test</span></div>
+<span class="arrow reveal" aria-hidden="true">&rarr;</span>
+<div class="st reveal"><span class="n">3</span><span class="big">⬇️</span><b>Download and practise</b><span>Word to edit, or PDF to print</span></div>
 </div>
 
 <h2 class="ht reveal">Frequently Asked Questions</h2>

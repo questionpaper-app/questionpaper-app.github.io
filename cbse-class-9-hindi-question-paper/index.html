@@ -72,7 +72,7 @@ a{color:var(--accent)}
 .subjs.five{grid-template-columns:repeat(5,1fr);gap:12px}
 .subj{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;text-decoration:none;color:var(--fg);
   box-shadow:0 2px 10px rgba(17,26,58,.04);transition:transform .3s,box-shadow .3s,border-color .3s}
-.subj:hover{transform:translateY(-4px);border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
+.subj:hover{transform:translateY(calc(var(--fy,0px) - 4px)) scale(var(--fs,1));border-color:#a5b4fc;box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
 .subj b{display:block;font-size:18px;font-weight:600;line-height:1.3}
 .subj div span{color:var(--muted);font-size:14.5px}
 .five .subj{gap:12px;padding:12px 12px}
@@ -124,7 +124,7 @@ a{color:var(--accent)}
 .ghead span:last-child{color:var(--accent);white-space:nowrap}
 .chap{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:11px 13px;background:#fff;font-size:15px;color:var(--fg);line-height:1.35;
   transition:transform .3s,box-shadow .3s,border-color .3s}
-.chap:hover{transform:translateY(-3px);border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
+.chap:hover{transform:translateY(calc(var(--fy,0px) - 3px)) scale(var(--fs,1));border-color:#a5b4fc;box-shadow:0 14px 24px -14px rgba(29,78,216,.4)}
 .chap .ico{width:40px;height:40px;font-size:15px}
 /* pattern */
 .pattern{display:grid;grid-template-columns:230px 1fr;gap:18px;align-items:center;margin:34px 0 0;background:linear-gradient(90deg,#eef0ff,#f4f1ff);border:1px solid #e2e4fb;border-radius:20px;padding:18px}
@@ -185,7 +185,7 @@ a{color:var(--accent)}
  .duo,.pattern,.mrow{grid-template-columns:minmax(0,1fr)}
  .mcol+.mcol{border-left:0;padding-left:0}
  .more{padding-right:26px}.more .books{display:none}
- .steps{flex-direction:column}.steps .arrow{transform:rotate(90deg)}
+ .steps{flex-direction:column}.steps .arrow{transform:translateY(var(--fy,0px)) rotate(90deg)}
 }
 @media (max-width:560px){
  body{font-size:15.5px}
@@ -215,7 +215,7 @@ a{color:var(--accent)}
 <div class="crumbs"><a href="../index.html">Home</a> › CBSE › Class 9 › Hindi</div>
 <section class="hero">
 <div>
-<span class="chip">CBSE Class 9 · Hindi</span>
+<span class="chip reveal">CBSE Class 9 · Hindi</span>
 <h1>Create a <em>Class 9 Hindi</em> Question Paper in Minutes</h1>
 <p class="lead">Choose any or all 12 lessons from the NCERT Ganga (गंगा) book and get a unit test, term or half-yearly paper with an answer key and your school's logo.</p>
 <div class="btns">
@@ -224,7 +224,7 @@ a{color:var(--accent)}
 </div>
 <p class="ticks">4 free AI credits · No card needed · Word &amp; PDF downloads</p>
 </div>
-<div class="art" role="img" aria-label="Layout of a Class 9 Hindi paper">
+<div class="art reveal" role="img" aria-label="Layout of a Class 9 Hindi paper">
 <div class="paper">
 <div class="school">YOUR SCHOOL NAME</div>
 <div class="exam">HALF-YEARLY EXAMINATION 2026-27</div>
@@ -240,7 +240,7 @@ a{color:var(--accent)}
 <div class="strip reveal"><b>Fresh questions every time, from the lessons you pick.</b><ul><li><span aria-hidden="true">📚</span>12 NCERT lessons</li><li><span aria-hidden="true">📝</span>20 to 80 marks</li><li><span aria-hidden="true">🛡️</span>Answer key included</li></ul></div>
 
 <h2 class="ht reveal">Choose your lessons <small>tick any or all in the app</small></h2>
-<div class="chaps reveal"><div class="ghead"><span>Reading (अपठित बोध)</span><span></span></div><div class="chap"><span class="ico t0">1</span>Two unseen passages</div><div class="ghead"><span>Grammar (व्यावहारिक व्याकरण)</span><span></span></div><div class="chap"><span class="ico t1">2</span>समानार्थी शब्द, मुहावरे, उपसर्ग, प्रत्यय, विराम चिह्न, पद-भेद</div><div class="ghead"><span>Writing (रचनात्मक लेखन)</span><span></span></div><div class="chap"><span class="ico t2">3</span>अनुच्छेद, अनौपचारिक पत्र, संवाद, चित्र आधारित लेखन</div><div class="ghead"><span>Prose (गद्य खंड)</span><span></span></div><div class="chap"><span class="ico t3">4</span>दो बैलों की कथा</div><div class="chap"><span class="ico t4">5</span>क्या लिखूँ?</div><div class="chap"><span class="ico t0">6</span>संवादहीन</div><div class="chap"><span class="ico t1">7</span>ऐसी भी बातें होती हैं</div><div class="chap"><span class="ico t2">8</span>आखिरी चट्टान तक</div><div class="chap"><span class="ico t3">9</span>रीढ़ की हड्डी</div><div class="chap"><span class="ico t4">10</span>मैं और मेरा देश</div><div class="ghead"><span>Poems (काव्य खंड)</span><span></span></div><div class="chap"><span class="ico t0">11</span>पद</div><div class="chap"><span class="ico t1">12</span>राम-लक्ष्मण-परशुराम संवाद</div><div class="chap"><span class="ico t2">13</span>भारती, जय, विजय करो!</div><div class="chap"><span class="ico t3">14</span>झाँसी की रानी</div><div class="chap"><span class="ico t4">15</span>घर की याद</div></div>
+<div class="chaps"><div class="ghead reveal"><span>Reading (अपठित बोध)</span><span></span></div><div class="chap reveal"><span class="ico t0">1</span>Two unseen passages</div><div class="ghead reveal"><span>Grammar (व्यावहारिक व्याकरण)</span><span></span></div><div class="chap reveal"><span class="ico t1">2</span>समानार्थी शब्द, मुहावरे, उपसर्ग, प्रत्यय, विराम चिह्न, पद-भेद</div><div class="ghead reveal"><span>Writing (रचनात्मक लेखन)</span><span></span></div><div class="chap reveal"><span class="ico t2">3</span>अनुच्छेद, अनौपचारिक पत्र, संवाद, चित्र आधारित लेखन</div><div class="ghead reveal"><span>Prose (गद्य खंड)</span><span></span></div><div class="chap reveal"><span class="ico t3">4</span>दो बैलों की कथा</div><div class="chap reveal"><span class="ico t4">5</span>क्या लिखूँ?</div><div class="chap reveal"><span class="ico t0">6</span>संवादहीन</div><div class="chap reveal"><span class="ico t1">7</span>ऐसी भी बातें होती हैं</div><div class="chap reveal"><span class="ico t2">8</span>आखिरी चट्टान तक</div><div class="chap reveal"><span class="ico t3">9</span>रीढ़ की हड्डी</div><div class="chap reveal"><span class="ico t4">10</span>मैं और मेरा देश</div><div class="ghead reveal"><span>Poems (काव्य खंड)</span><span></span></div><div class="chap reveal"><span class="ico t0">11</span>पद</div><div class="chap reveal"><span class="ico t1">12</span>राम-लक्ष्मण-परशुराम संवाद</div><div class="chap reveal"><span class="ico t2">13</span>भारती, जय, विजय करो!</div><div class="chap reveal"><span class="ico t3">14</span>झाँसी की रानी</div><div class="chap reveal"><span class="ico t4">15</span>घर की याद</div></div>
 
 <div class="pattern reveal" id="pattern"><div><h2>Paper Pattern<span>(Class 9 Hindi, 80 marks)</span></h2><p>80 marks · 3 hours · sections A to D</p></div><div class="secs"><div class="sbox"><b>Section A</b><span>Reading: अपठित बोध</span><small>2 passages</small><em>14 marks</em></div><div class="sbox"><b>Section B</b><span>Grammar: व्यावहारिक व्याकरण</span><small>any 16 of 20</small><em>16 marks</em></div><div class="sbox"><b>Section C</b><span>Textbook: गंगा</span><small>MCQs, short and long answers</small><em>30 marks</em></div><div class="sbox"><b>Section D</b><span>Writing: रचनात्मक लेखन</span><small>4 tasks</small><em>20 marks</em></div></div></div>
 
